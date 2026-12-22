@@ -1,0 +1,2133 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To myyy sonaa❤️‍🩹😘🥰 | For Tanusree Ghosh</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Tailwind Custom Theme Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            roseDeep: "#9f1239",
+            roseMain: "#e11d48",
+            blush: "#fff1f2",
+            blushSoft: "#ffe4e6",
+            goldSoft: "#d4af37",
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', "cursive"],
+            serif: ['"Playfair Display"', "serif"],
+            sans: ['"Poppins"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #050307;
+      background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.08)), url('./spider-background.jpg');
+      background-position: center top;
+      background-size: cover;
+      background-attachment: fixed;
+      color: #4c0519;
+      overflow-x: hidden;
+    }
+
+    /* Glassmorphism utility */
+    .glass-card {
+      background: rgba(5, 4, 8, 0.28);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 55, 75, 0.55);
+      box-shadow: 0 12px 35px rgba(255, 0, 35, 0.18);
+    }
+
+    /* Floating ambient hearts container */
+    #particles-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -40px;
+      user-select: none;
+      pointer-events: none;
+      animation: floatUp linear infinite;
+      opacity: 0.65;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) translateX(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.75;
+      }
+      85% {
+        opacity: 0.55;
+      }
+      100% {
+        transform: translateY(-110vh) translateX(35px) rotate(25deg) scale(1.15);
+        opacity: 0;
+      }
+    }
+
+    /* Subtle pulse for romantic icons */
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      25% {
+        transform: scale(1.12);
+      }
+      45% {
+        transform: scale(0.98);
+      }
+      65% {
+        transform: scale(1.08);
+      }
+    }
+
+    .heartbeat {
+      animation: heartbeat 2.2s ease-in-out infinite;
+    }
+
+    /* Polaroid frame styling */
+    .polaroid {
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-6px) rotate(0deg) !important;
+      box-shadow: 0 20px 40px rgba(159, 18, 57, 0.18);
+    }
+
+    /* Gold shimmer border accent */
+    .gold-line {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #d4af37, #e11d48, #d4af37, transparent);
+    }
+
+    /* Music equalizer bars */
+    .eq-bar {
+      width: 3px;
+      border-radius: 9999px;
+      background: #e11d48;
+      animation: eqBounce 0.9s ease-in-out infinite alternate;
+    }
+    .eq-paused .eq-bar {
+      animation-play-state: paused;
+      height: 5px !important;
+    }
+    @keyframes eqBounce {
+      0% { height: 5px; }
+      100% { height: 18px; }
+    }
+
+    /* Spinning vinyl disc animation */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .vinyl-spin {
+      animation: spinSlow 6s linear infinite;
+    }
+    .vinyl-paused {
+      animation-play-state: paused;
+    }
+
+    /* Custom rose range sliders for seek & volume */
+    input[type="range"].rose-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: rgba(225, 29, 72, 0.2);
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"].rose-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      background: #e11d48;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(159, 18, 57, 0.35);
+      cursor: pointer;
+    }
+    input[type="range"].rose-slider::-moz-range-thumb {
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      background: #e11d48;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(159, 18, 57, 0.35);
+      cursor: pointer;
+    }
+
+    /* Confetti burst piece */
+    .confetti-piece {
+      position: fixed;
+      top: -20px;
+      z-index: 100;
+      pointer-events: none;
+      animation: confettiFall linear forwards;
+    }
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    html { scroll-behavior: auto; }
+    body { color: #fff; min-height: 100vh; background-attachment: fixed; }
+    .page-section { display: none !important; }
+    .page-section.page-active { display: block !important; }
+    .private-gallery-locked { display: none !important; }
+    main .page-section { min-height: calc(100vh - 82px); }
+    .glass-card .text-roseDeep, .glass-card .text-rose-900,
+    .glass-card .text-rose-800, .glass-card .text-rose-700,
+    main .page-section > div > .text-roseDeep { color: #fff !important; }
+    .page-nav-btn {
+      flex: 0 0 auto; border: 1px solid rgba(255,70,90,.62);
+      color: #fff; background: rgba(10,8,12,.45); border-radius: 999px;
+      padding: .62rem .9rem; font-weight: 600; transition: .2s ease;
+      box-shadow: inset 0 0 12px rgba(255,0,40,.08);
+    }
+    .page-nav-btn:hover, .page-nav-btn.active {
+      background: rgba(220,0,35,.28); border-color: #ff263f;
+      box-shadow: 0 0 18px rgba(255,0,40,.48); color: #fff;
+    }
+    header nav { background: rgba(5,4,8,.62) !important; border-color: rgba(255,40,65,.65) !important; }
+    footer.page-section { background: rgba(5,4,8,.75) !important; border-color: rgba(255,50,70,.45) !important; }
+    /* Translucent glass styling for cards, letters, photo frames and panels */
+    .glass-card {
+      background: rgba(5, 4, 8, 0.22) !important;
+      border-color: rgba(255, 75, 95, 0.48);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+    .polaroid {
+      background: rgba(8, 6, 10, 0.28) !important;
+      border: 1px solid rgba(255, 180, 190, 0.30);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+    main .page-section div[class*="bg-white"],
+    main .page-section div[class*="bg-rose-50"],
+    main .page-section div[class*="bg-black/"],
+    #photoLock,
+    #audioDiagBox {
+      background-color: rgba(5, 4, 8, 0.24) !important;
+      color: #fff;
+      border-color: rgba(255, 110, 130, 0.42);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+    header nav { background: rgba(5,4,8,.30) !important; }
+    footer.page-section { background: rgba(5,4,8,.30) !important; }
+    #music-banner .mt-6.space-y-4 {
+      background: rgba(5, 4, 8, 0.22) !important;
+      border-color: rgba(255, 110, 130, 0.38) !important;
+    }
+    #permanentSongSelect { background: rgba(5, 4, 8, 0.30) !important; color: #fff !important; }
+    #permanentSongSelect option { background: #171017; color: #fff; }
+
+    @media (max-width: 640px) {
+      header { padding-top: .35rem !important; }
+      header nav { border-radius: 1rem !important; }
+      .page-nav-btn { padding: .55rem .75rem; font-size: .72rem; }
+    }
+
+
+    /* Fully transparent boxes: only border + text visible */
+    .glass-card, .polaroid,
+    main .page-section div[class*="bg-white"],
+    main .page-section div[class*="bg-rose-50"],
+    main .page-section div[class*="bg-black/"],
+    #photoLock, #audioDiagBox,
+    #music-banner .mt-6.space-y-4 {
+      background: transparent !important;
+      background-color: transparent !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: none !important;
+      text-shadow: 0 1px 3px rgba(0,0,0,.85);
+    }
+
+    /* Clear transparent boxes everywhere (match "Always Your Safe Place" style) */
+    main [class*="backdrop-blur"], section [class*="backdrop-blur"],
+    main [class*="bg-white"], main [class*="bg-rose-50"], main [class*="bg-rose-100"],
+    main [class*="bg-black/"], main [class*="bg-gradient"] {
+      background: transparent !important;
+      background-color: transparent !important;
+      background-image: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: none !important;
+    }
+    main .page-section div[class*="rounded-2xl"][class*="bg-rose-50"],
+    main .page-section div[class*="rounded-[2rem]"],
+    main .page-section article {
+      border: 1px solid rgba(255, 75, 95, 0.48) !important;
+    }
+    main .page-section h2, main .page-section h3 { color: #fff !important; text-shadow: 0 1px 4px rgba(0,0,0,.9); }
+    main .page-section p { color: #ff9aa8 !important; text-shadow: 0 1px 4px rgba(0,0,0,.9); }
+  </style>
+</head>
+<body class="relative min-h-screen selection:bg-roseMain selection:text-white">
+  <!-- Ambient Floating Hearts Layer -->
+  <div id="particles-container" aria-hidden="true"></div>
+
+  <!-- Separate-screen horizontal navigation -->
+  <header class="sticky top-0 z-50 w-full px-2 py-2 sm:px-4">
+    <nav class="mx-auto flex max-w-6xl items-center gap-2 rounded-2xl border px-3 py-2 sm:rounded-full sm:px-4">
+      <button type="button" data-page-target="home" class="page-nav-btn active">❤️ Sonaaa</button>
+      <div class="flex min-w-0 flex-1 items-center gap-2 overflow-x-auto whitespace-nowrap px-1" style="scrollbar-width:none;">
+        <button type="button" data-page-target="home" class="page-nav-btn active">🏠 Home</button>
+        <button type="button" data-page-target="game" class="page-nav-btn">🎮 Game</button>
+        <button type="button" data-page-target="love" class="page-nav-btn">💗 Love</button>
+        <button type="button" data-page-target="music" class="page-nav-btn">🎵 Music</button>
+        <button type="button" data-page-target="photos" class="page-nav-btn">📸 Photos</button>
+      </div>
+      <button id="toggleParticlesBtn" type="button" class="page-nav-btn shrink-0" title="Toggle floating hearts">✨</button>
+    </nav>
+  </header>
+
+  
+  <div id="playlistPage" class="fixed inset-0 z-[100] hidden flex-col overflow-y-auto bg-black/90 px-4 py-6 text-white backdrop-blur-sm">
+    <div class="mx-auto w-full max-w-xl">
+      <div class="flex items-center justify-between">
+        <h2 class="font-script text-5xl text-rose-200">Our Playlist 🎶</h2>
+        <button type="button" id="closePlaylistBtn" class="rounded-full bg-white/15 px-4 py-2 text-sm font-semibold">✕ Close</button>
+      </div>
+      <p class="mt-1 text-sm text-rose-100">Tap a song to play it.</p>
+      <ul id="playlistItems" class="mt-5 space-y-3"></ul>
+    </div>
+  </div>
+  <main class="relative z-10">
+    <!-- 1. HERO SECTION -->
+    <section
+      id="hero"
+      class="mx-auto flex min-h-[86vh] max-w-5xl flex-col items-center justify-center px-4 py-12 text-center sm:px-6 page-section"
+     data-page="home">
+      <div class="glass-card w-full rounded-3xl px-6 py-12 sm:px-12 sm:py-16">
+        <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-rose-100/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-roseDeep sm:text-sm">
+          <span>Dedicated to my one and only</span>
+        </p>
+
+        <h1 class="mt-2 font-serif text-4xl font-bold leading-tight text-roseDeep sm:text-6xl md:text-7xl">
+          To myyy sonaa❤️‍🩹😘🥰
+        </h1>
+
+        <p class="mt-4 font-script text-3xl text-roseMain sm:text-5xl">
+          My favourite person and my cutee🫶❤️‍🩹
+        </p>
+
+        <div class="gold-line mx-auto my-6 w-48 sm:w-72"></div>
+
+        <p class="mx-auto max-w-2xl text-base font-medium text-rose-900/90 sm:text-lg">
+          For <span class="font-semibold text-roseDeep">Tanusree Ghosh</span> — From
+          <span class="font-semibold text-roseDeep">Rohit Gope</span>
+        </p>
+
+        <!-- DOB & Cooch Behar Badge + Hero Live Counter -->
+        <div class="mx-auto mt-4 flex flex-wrap items-center justify-center gap-2.5 text-xs font-semibold text-roseDeep sm:text-sm">
+          <span class="rounded-full border border-rose-200 bg-white/85 px-3.5 py-1.5 shadow-sm">
+            🎂 DOB: 12.12.2009
+          </span>
+          <span class="rounded-full border border-rose-200 bg-white/85 px-3.5 py-1.5 shadow-sm">
+            📍 Cooch Behar &amp; My Heart ❤️
+          </span>
+          <span id="heroDaysBadge" class="rounded-full border border-rose-200 bg-rose-100/90 px-3.5 py-1.5 shadow-sm">
+            ⏳ Loading days...
+          </span>
+        </div>
+
+        <p class="mx-auto mt-3 max-w-xl text-sm text-rose-800/80 sm:text-base">
+          From Class IX friendship to forever love — every piece of this little website holds a piece of my heart for you.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <button
+            id="tapForSoundBtn"
+            type="button"
+            onclick="unlockAndPlayAudio()"
+            class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-500 to-roseDeep px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition hover:scale-105 sm:text-base"
+          >
+            <span>🔊 Tap for Sound</span>
+          </button>
+          <a
+            href="#music-banner"
+            class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-roseMain to-roseDeep px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-rose-300 transition hover:scale-105 hover:shadow-xl sm:text-base"
+          >
+            <span>Open Your Surprise</span>
+            <span>💌</span>
+          </a>
+          <a
+            href="#quiz"
+            class="inline-flex items-center gap-2 rounded-full border border-rose-300 bg-white/80 px-6 py-3.5 text-sm font-semibold text-roseDeep transition hover:bg-rose-50 sm:text-base"
+          >
+            <span>Take Our Quiz</span>
+            <span>🎀</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DEDICATED MUSIC PLAYER BANNER -->
+    <section id="music-banner" class="mx-auto max-w-5xl px-4 py-8 sm:px-6 page-section" data-page="music">
+      <div class="glass-card rounded-3xl p-6 md:p-8">
+        <!-- Top Row: Spinning Vinyl, Track Info, Upload Button -->
+        <div class="flex flex-col items-center justify-between gap-5 md:flex-row">
+          <div class="flex w-full items-center gap-4 text-left md:w-auto">
+            <!-- Spinning Vinyl Disc -->
+            <div
+              id="vinylDisc"
+              class="vinyl-spin vinyl-paused relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full border-2 border-rose-200 bg-gradient-to-br from-rose-950 via-roseDeep to-rose-950 shadow-lg"
+            >
+              <div class="h-11 w-11 rounded-full border border-white/20"></div>
+              <div class="absolute flex h-6 w-6 items-center justify-center rounded-full bg-rose-100 text-[10px]">
+                ❤️
+              </div>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="text-xs font-semibold uppercase tracking-wider text-roseMain">Our Special Soundtrack</p>
+              <h2 id="bannerTrackTitle" class="truncate font-serif text-lg font-bold text-roseDeep sm:text-2xl">
+                Tere Hawaale (Slowed Reverb) – Arijit Singh
+              </h2>
+              <p id="bannerTrackStatus" class="text-xs text-rose-800/80 sm:text-sm">
+                Tap Play to listen, or upload any MP3 from your phone ❤️
+              </p>
+            </div>
+          </div>
+
+          <div class="flex w-full flex-wrap items-center justify-center gap-2.5 md:w-auto md:justify-end">
+            <!-- 1-Tap Sound Unlock Button -->
+            <button
+              id="bannerUnlockBtn"
+              type="button"
+              onclick="unlockAndPlayAudio()"
+              class="inline-flex items-center gap-2 rounded-full bg-roseDeep px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-roseMain active:scale-95"
+            >
+              <span>🔊 Tap for Sound</span>
+            </button>
+            <!-- Upload MP3 button -->
+            <label
+              for="mp3UploadInput"
+              class="inline-flex cursor-pointer items-center gap-2 rounded-full border border-rose-300 bg-white px-5 py-2.5 text-sm font-semibold text-roseDeep shadow-sm transition hover:bg-rose-50 active:scale-95"
+            >
+              <span>📁 Pick MP3 File</span>
+            </label>
+            <input
+              id="mp3UploadInput"
+              type="file"
+              accept="audio/*,.mp3"
+              class="hidden"
+            />
+          </div>
+        </div>
+
+        <!-- On-Screen Audio Diagnostic Status -->
+        <div
+          id="audioDiagBox"
+          class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-rose-200/80 bg-rose-50/80 px-4 py-2.5 text-xs text-rose-900"
+        >
+          <span id="audioSourceBadge" class="font-semibold text-roseDeep">Source: Checking song.mp3...</span>
+          <span id="audioDiagDetails" class="break-all font-mono text-[11px] text-rose-800/85">
+            readyState=0 | src=none | err=none
+          </span>
+        </div>
+
+        <!-- Bottom Row: Interactive Seek Bar, Play/Pause, Loop & Volume Controls -->
+        <div class="mt-6 space-y-4 rounded-2xl border border-rose-200/70 bg-white/60 p-4 sm:p-5">
+          <!-- Progress Scrubber -->
+          <div class="flex items-center gap-3">
+            <span id="currentTimeLabel" class="w-10 text-right text-xs font-semibold text-roseDeep tabular-nums">0:00</span>
+            <input
+              id="seekSlider"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              class="rose-slider flex-1"
+              aria-label="Seek audio progress"
+            />
+            <span id="durationLabel" class="w-10 text-xs font-semibold text-roseDeep tabular-nums">0:00</span>
+          </div>
+
+          <!-- Controls Row -->
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <!-- Play / Pause & Loop -->
+            <div class="flex items-center gap-3">
+              <button
+                type="button"
+                onclick="togglePlayPause()"
+                class="play-toggle-btn inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-roseMain to-roseDeep px-6 py-2.5 text-sm font-semibold text-white shadow-md transition hover:scale-105 active:scale-95"
+              >
+                <span class="play-icon">▶</span>
+                <span class="play-label">Play</span>
+              </button>
+
+              <button
+                id="loopToggleBtn"
+                type="button"
+                onclick="toggleLoop()"
+                class="rounded-full border border-rose-300 bg-rose-100 px-3.5 py-2 text-xs font-semibold text-roseDeep transition hover:bg-rose-200"
+                title="Toggle auto-loop"
+              >
+                🔁 Loop: On
+              </button>
+            </div>
+
+            <!-- Volume Slider & Mute Toggle -->
+            <div class="flex w-full items-center gap-2.5 sm:w-auto">
+              <button
+                id="muteToggleBtn"
+                type="button"
+                onclick="toggleMute()"
+                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm text-roseDeep transition hover:bg-rose-200"
+                aria-label="Mute or unmute audio"
+              >
+                🔊
+              </button>
+              <input
+                id="volumeSlider"
+                type="range"
+                min="0"
+                max="100"
+                value="85"
+                class="rose-slider w-full sm:w-28"
+                aria-label="Volume control"
+              />
+              <span id="volumeLabel" class="w-9 text-right text-xs font-semibold text-roseDeep tabular-nums">85%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--
+        ====================================================================
+        PERMANENT SONG FOR NETLIFY / HOSTING:
+        Place your converted audio file in the same folder as index.html and
+        name it `song.mp3` (Tere Hawaale - Arijit Singh). Multiple <source>
+        fallbacks are provided, plus a gentle Web Audio API chime fallback
+        only if `song.mp3` cannot be loaded.
+        ====================================================================
+      -->
+      <div class="mx-auto mt-4 flex max-w-xl flex-wrap items-center justify-center gap-2 rounded-2xl border border-rose-300/40 bg-black/35 p-3 text-white backdrop-blur-sm">
+        <button type="button" id="openPlaylistBtn" class="rounded-full bg-white px-5 py-2 text-sm font-bold text-roseDeep shadow-lg transition active:scale-95">🎵 Choose a song</button>
+        <select id="permanentSongSelect" class="hidden rounded-xl border border-rose-300/50 bg-black/70 px-3 py-2 text-sm text-white" aria-label="Optional song selection">
+          <option value="song.mp3">Tu Puchh Nahio Haal Fakira Da</option>
+          <option value="song2.mp3">Meri Zindagi Hai Tu</option>
+          <option value="song3.mp3">Me Tere Te Mar Gyi Sajnaa Ree</option>
+          <option value="song4.mp3">Ruposh</option>
+          <option value="song5.mp3">Tumse Mohabbat Hai</option>
+          <option value="song6.mp3">Special Song 1</option>
+          <option value="song7.mp3">Itni Si Baat Hain</option>
+          <option value="song8.mp3">Special Song 2</option>
+          <option value="song9.mp3">Sahiba</option>
+          <option value="none">No song (optional)</option>
+        </select>
+        <span class="text-xs text-rose-100">Choose either included song, or turn music off. You can also pick an MP3 from your phone.</span>
+      </div>
+      <audio id="bgMusic" preload="metadata" playsinline loop>
+        <source src="./song.mp3" type="audio/mpeg" />
+      </audio>
+    </section>
+
+    <!-- 3. OUR STORY & TIMELINE SECTION -->
+    <section id="story" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 page-section" data-page="love">
+      <div class="mb-10 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Every Step Together</p>
+        <h2 class="mt-1 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">Our Story &amp; Timeline</h2>
+        <div class="gold-line mx-auto mt-4 w-32"></div>
+      </div>
+
+      <!-- Key Details & Live Counter Cards -->
+      <div class="mb-10 grid gap-5 md:grid-cols-3">
+        <!-- Date of Birth Card -->
+        <div class="glass-card rounded-3xl p-6 text-center">
+          <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-100 text-2xl">🎂</div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-roseMain">The Day An Angel Arrived</p>
+          <p class="mt-1 font-serif text-2xl font-bold text-roseDeep">12.12.2009</p>
+          <p class="mt-1 text-sm text-rose-800/80">Tanusree Ghosh’s most special day</p>
+        </div>
+
+        <!-- Location Card -->
+        <div class="glass-card rounded-3xl p-6 text-center">
+          <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-100 text-2xl">📍</div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-roseMain">Where She Lives</p>
+          <p class="mt-1 font-serif text-2xl font-bold text-roseDeep">Cooch Behar</p>
+          <p class="mt-1 text-sm text-rose-800/80">And forever in my heart ❤️</p>
+        </div>
+
+        <!-- Live Milestone Counter Card -->
+        <div class="glass-card rounded-3xl p-6 text-center">
+          <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-100 text-2xl">⏳</div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-roseMain">Making The World Brighter For</p>
+          <p id="daysCounter" class="mt-1 font-serif text-2xl font-bold text-roseDeep">0 Days</p>
+          <p id="ageCounter" class="mt-1 text-xs text-rose-800/80 sm:text-sm">Calculating every precious second...</p>
+        </div>
+      </div>
+
+      <!-- Vertical Timeline -->
+      <div class="relative mx-auto max-w-3xl space-y-6 before:absolute before:left-5 before:top-2 before:h-[calc(100%-1rem)] before:w-0.5 before:bg-gradient-to-b before:from-roseMain before:via-goldSoft before:to-roseDeep md:before:left-1/2 md:before:-translate-x-1/2">
+        <!-- Milestone 1 -->
+        <div class="relative flex items-start gap-4 md:justify-start">
+          <div class="z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-roseMain text-lg text-white shadow md:absolute md:left-1/2 md:-translate-x-1/2">
+            📚
+          </div>
+          <div class="glass-card w-full rounded-2xl p-5 md:w-[calc(50%-2.25rem)] md:text-right">
+            <span class="inline-block rounded-full bg-rose-100 px-3 py-0.5 text-xs font-semibold text-roseDeep">Chapter 1 • Class IX</span>
+            <h3 class="mt-2 font-serif text-xl font-bold text-roseDeep">Where It All Began</h3>
+            <p class="mt-1 text-sm text-rose-900/85">
+              In Class IX, our paths crossed. Back then, I started as your only friend — the one who was always there to listen and smile with you.
+            </p>
+          </div>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="relative flex items-start gap-4 md:justify-end">
+          <div class="z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-roseDeep text-lg text-white shadow md:absolute md:left-1/2 md:-translate-x-1/2">
+            💬
+          </div>
+          <div class="glass-card w-full rounded-2xl p-5 md:w-[calc(50%-2.25rem)]">
+            <span class="inline-block rounded-full bg-rose-100 px-3 py-0.5 text-xs font-semibold text-roseDeep">Chapter 2 • Growing Closer</span>
+            <h3 class="mt-2 font-serif text-xl font-bold text-roseDeep">From Best Friend to Favourite Person</h3>
+            <p class="mt-1 text-sm text-rose-900/85">
+              Every conversation, laugh, and memory turned simple friendship into the deepest feeling I have ever known. You became my safe place.
+            </p>
+          </div>
+        </div>
+
+        <!-- Milestone 3 -->
+        <div class="relative flex items-start gap-4 md:justify-start">
+          <div class="z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-roseMain text-lg text-white shadow md:absolute md:left-1/2 md:-translate-x-1/2">
+            ❤️‍🩹
+          </div>
+          <div class="glass-card w-full rounded-2xl p-5 md:w-[calc(50%-2.25rem)] md:text-right">
+            <span class="inline-block rounded-full bg-rose-100 px-3 py-0.5 text-xs font-semibold text-roseDeep">Chapter 3 • Today</span>
+            <h3 class="mt-2 font-serif text-xl font-bold text-roseDeep">Her Everything &amp; Her Boyfriend</h3>
+            <p class="mt-1 text-sm text-rose-900/85">
+              Now I am proud to be your boyfriend and your everything, sonaaa. Loving you deeply is the best part of every single day.
+            </p>
+          </div>
+        </div>
+
+        <!-- Milestone 4 -->
+        <div class="relative flex items-start gap-4 md:justify-end">
+          <div class="z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-goldSoft text-lg text-white shadow md:absolute md:left-1/2 md:-translate-x-1/2">
+            💍
+          </div>
+          <div class="glass-card w-full rounded-2xl p-5 md:w-[calc(50%-2.25rem)]">
+            <span class="inline-block rounded-full bg-amber-100 px-3 py-0.5 text-xs font-semibold text-amber-800">Chapter 4 • Forever Ahead</span>
+            <h3 class="mt-2 font-serif text-xl font-bold text-roseDeep">Our Promise of Tomorrow</h3>
+            <p class="mt-1 text-sm text-rose-900/85">
+              I will never leave you, and one day I will marry you and build a beautiful life together with you, Tanusree.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PHOTO GALLERY (5 POLAROID FRAMES) -->
+    <section id="gallery" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 page-section" data-page="photos">
+      <div id="photoLock" class="mx-auto flex min-h-[65vh] max-w-xl flex-col items-center justify-center rounded-3xl border border-rose-300/40 p-7 text-center text-white shadow-2xl backdrop-blur-xl">
+        <div class="mb-4 text-5xl">🔒💗</div>
+        <p class="text-xs font-bold uppercase tracking-[0.28em] text-rose-200">Private memories</p>
+        <h2 class="mt-3 font-serif text-3xl font-bold">Photos are locked</h2>
+        <p class="mt-3 text-sm text-rose-100/80">Enter the password to open our little scrapbook.</p>
+        <form id="photoUnlockForm" class="mt-6 flex w-full max-w-sm flex-col gap-3">
+          <input id="photoPassword" type="password" autocomplete="off" placeholder="Enter password" class="w-full rounded-full border border-rose-200/40 bg-white/10 px-5 py-3 text-center text-white outline-none placeholder:text-rose-100/60 focus:border-rose-300" required />
+          <button type="submit" class="rounded-full bg-rose-600 px-6 py-3 font-bold text-white shadow-lg transition hover:bg-rose-500">Unlock Photos ❤️</button>
+          <p id="photoLockError" class="hidden text-sm text-rose-200">Wrong password. Please try again.</p>
+        </form>
+      </div>
+      <div id="photoGalleryContent" class="hidden">
+      <div class="mb-10 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Our Little Scrapbook</p>
+        <h2 class="mt-1 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">My Favourite Photos of You</h2>
+        <p class="mx-auto mt-2 max-w-xl text-sm text-rose-800/80 sm:text-base">
+          All photos are bundled permanently with this website and open only after the password.
+        </p>
+        <div class="gold-line mx-auto mt-4 w-32"></div>
+      </div>
+
+      <!--
+        ====================================================================
+        HOW TO ADD YOUR REAL PHOTOS WHEN HOSTING:
+        Place your extracted saree photos in the same folder as index.html:
+          - photo1.jpg (holding small yellow flowers by the railing, teal saree)
+          - photo2.jpg (adjusting her hair outdoors, teal saree)
+          - photo3.jpg, photo4.jpg, photo5.jpg (optional extra memories)
+        Each frame falls back gracefully and lets you upload/preview anytime.
+        ====================================================================
+      -->
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Photo 1: Real photo from PDF Page 1 -->
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="group relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-rose-50">
+            <img
+              id="galleryImg1"
+              alt="Private photo — unlock the Photos section to view"
+              data-private-photo="true"
+              class="h-full w-full cursor-pointer object-cover transition duration-500 group-hover:scale-105"
+              onclick="openLightbox('galleryImg1', 'Holding small yellow flowers in your teal saree ❤️')"
+            />
+            <label
+              for="photoInput1"
+              class="absolute bottom-3 left-1/2 -translate-x-1/2 cursor-pointer whitespace-nowrap rounded-full bg-white/90 px-4 py-1.5 text-xs font-semibold text-roseDeep shadow backdrop-blur transition hover:bg-roseMain hover:text-white"
+            >
+              📷 Replace / Upload Photo 1
+            </label>
+            <input id="photoInput1" type="file" accept="image/*" class="hidden" onchange="previewPhoto(event, 'galleryImg1')" />
+          </div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">That smile that steals my heart ❤️</p>
+        </div>
+
+        <!-- Photo 2: Real photo from PDF Page 2 -->
+        
+
+        <!-- Photo 3: Extra slot -->
+        
+
+        <!-- Photo 4: Extra slot -->
+        
+
+        <!-- Photo 5: Extra slot -->
+        
+      </div>
+
+      <div class="mt-12 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain">A few more memories</p>
+        <h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep sm:text-3xl">Little moments, kept forever ✨</h3>
+      </div>
+      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg6" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">A little IDK, IDC, IDGAF mood 💗</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg7" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">A beautiful day in turquoise 🌿</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg8" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">A soft little memory 🌸</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg9" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Little moments 💗</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg10" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Pure smiles 🌸</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg11" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Cute vibes ✨</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg12" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Soft memory 🌷</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg -rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg13" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Forever favourite 💕</p>
+        </div>
+        <div class="polaroid rounded-2xl p-3.5 shadow-lg rotate-1">
+          <div class="aspect-[4/5] overflow-hidden rounded-xl bg-rose-50"><img id="galleryImg14" alt="Private memory photo" class="h-full w-full object-cover" /></div>
+          <p class="mt-3 text-center font-script text-2xl text-roseDeep">Always you 🫶</p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- 5. HEARTFELT LOVE LETTER SECTION -->
+    <section id="letter" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 page-section" data-page="love">
+      <div class="glass-card relative overflow-hidden rounded-3xl p-7 sm:p-12">
+        <div class="absolute right-6 top-6 text-5xl opacity-15" aria-hidden="true">💌</div>
+        <div class="mb-6 text-center">
+          <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Straight From My Heart</p>
+          <h2 class="mt-1 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">A Letter For You, Sonaaa</h2>
+          <div class="gold-line mx-auto mt-4 w-32"></div>
+        </div>
+
+        <div class="space-y-4 font-serif text-base leading-relaxed text-rose-950 sm:text-lg sm:leading-loose">
+          <p class="font-script text-3xl text-roseMain">My dearest Tanusree (sonaaa ❤️‍🩹),</p>
+          <p>
+            Sometimes I sit quietly and think about how lucky I am that our story started all the way back in Class IX.
+            Back then, I was just your only friend—someone who wanted to make sure you always had a shoulder to lean on
+            and someone who truly cared about your happiness. I didn’t know back then that the girl I was smiling with in
+            school would slowly become my whole world.
+          </p>
+          <p>
+            Over time, you turned my ordinary days into my favourite memories. Your kindness, your cute little habits,
+            and the warmth you bring into my life mean more to me than words can ever explain. You may live in Cooch
+            Behar, but your real home is forever right here inside my heart.
+          </p>
+          <p>
+            I want you to always remember this—no matter how busy life gets, no matter what challenges come our way,
+            <strong>I will never leave you</strong>. Just like I stood by you as your friend in Class IX, I will stand
+            by you as your boyfriend and your biggest supporter forever. And one day, when the time is right, I promise
+            that <strong>I will marry you</strong> and turn all our dreams into a lifetime together.
+          </p>
+          <p class="pt-4 text-right font-script text-3xl text-roseDeep">
+            Forever &amp; deeply yours,<br />
+            Rohit Gope ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5B. SPECIAL THOUGHTS & PROMISES GRID -->
+    <section id="promises" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 page-section" data-page="love">
+      <div class="mb-10 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Kept In My Heart</p>
+        <h2 class="mt-1 font-serif text-3xl font-bold text-roseDeep sm:text-4xl">Special Thoughts &amp; Promises</h2>
+        <div class="gold-line mx-auto mt-4 w-32"></div>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">🤝</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">I Will Never Leave You</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            Through every high and every low, my hand is yours to hold. I am not going anywhere, sonaaa.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">💍</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">I Will Marry You One Day</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            You are not just my today; you are my future, my dream, and the person I want to call my wife one day.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">🛡️</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">Always Your Safe Place</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            Just like in Class IX when I was your only friend, you can always come to me with anything in your heart.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">🥰</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">You Are My Cutee</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            Even your smallest smile is enough to fix my worst days. Never stop being the adorable soul you are.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">🏡</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">Cooch Behar To My Heart</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            Distance is just a number on a map when someone lives inside your heart every single second.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 transition hover:-translate-y-1">
+          <div class="mb-3 text-3xl">✨</div>
+          <h3 class="font-serif text-xl font-bold text-roseDeep">Celebrating You Always</h3>
+          <p class="mt-2 text-sm text-rose-900/85">
+            Since 12.12.2009, the world became a prettier place. I promise to keep reminding you how special you are.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TEMPLE-RUN STYLE GAME -->
+    <section id="run-game" class="mx-auto max-w-3xl px-4 py-14 sm:px-6 page-section" data-page="game">
+      <div class="glass-card rounded-3xl p-6 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Endless runner</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-roseDeep sm:text-4xl">Sonaaa Run 🏃‍♀️💗</h2>
+        <p class="mt-3 text-sm text-rose-900/85">Full-screen 3D runner. Tap = jump, swipe up = jump, swipe down = slide, swipe left/right = change lane. Collect hearts, dodge fire, pits and gates!</p>
+        <p class="mt-3 text-sm font-semibold text-white">🏆 Best: <span id="runBest">0</span> m</p>
+        <button id="runOpen" type="button" class="page-nav-btn mt-4">▶ Play Sonaaa Run</button>
+      </div>
+      <div id="runFull" style="display:none;position:fixed;inset:0;z-index:9999;background:#000;touch-action:none;user-select:none;-webkit-user-select:none">
+        <canvas id="runCanvas" style="position:absolute;inset:0;width:100%;height:100%;touch-action:none"></canvas>
+        <div style="position:absolute;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700;text-shadow:0 2px 6px #000;pointer-events:none;font-size:18px">
+          <span>❤️ <span id="runHearts">0</span></span><span><span id="runDist">0</span> m</span>
+        </div>
+        <button id="runClose" type="button" style="position:absolute;top:8px;right:10px;margin-top:34px;color:#fff;background:rgba(0,0,0,.5);border:1px solid #ff4b5f;border-radius:999px;padding:4px 12px;font-size:13px">✕ Exit</button>
+        <div id="runOverlay" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;background:rgba(5,4,8,.6)">
+          <div id="runMsg" style="font:700 28px serif;margin-bottom:14px;padding:0 16px">Ready to run, Sonaaa?</div>
+          <button id="runStart" type="button" class="page-nav-btn" style="font-size:18px;padding:.8rem 1.6rem">▶ Start Running</button>
+        </div>
+      </div>
+    </section>
+    <!-- 6. INTERACTIVE ROMANTIC QUIZ SECTION -->
+    <section id="quiz" class="mx-auto max-w-3xl px-4 py-14 sm:px-6 page-section" data-page="game">
+      <div class="mb-8 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-roseMain sm:text-sm">Just For Fun</p>
+        <h2 class="mt-1 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">Our Romantic Quiz</h2>
+        <p class="mt-2 text-sm text-rose-800/80 sm:text-base">Let’s see how well my cutee remembers our story! 🎀</p>
+        <div class="gold-line mx-auto mt-4 w-32"></div>
+      </div>
+
+      <div class="glass-card rounded-3xl p-6 sm:p-10">
+        <!-- Progress Header -->
+        <div class="mb-6 flex items-center justify-between text-xs font-semibold text-roseDeep sm:text-sm">
+          <span id="quizProgress">Question 1 of 4</span>
+          <span id="quizScoreBadge" class="rounded-full bg-rose-100 px-3 py-1">Score: 0 / 4</span>
+        </div>
+
+        <!-- Question Container -->
+        <div id="quizBody">
+          <h3 id="quizQuestion" class="mb-5 font-serif text-xl font-bold text-roseDeep sm:text-2xl">
+            Loading question...
+          </h3>
+          <div id="quizOptions" class="grid gap-3"></div>
+          <div id="quizFeedback" class="mt-4 hidden rounded-2xl p-3.5 text-sm font-medium"></div>
+          <div class="mt-6 flex justify-end">
+            <button
+              id="quizNextBtn"
+              type="button"
+              class="hidden rounded-full bg-gradient-to-r from-roseMain to-roseDeep px-6 py-2.5 text-sm font-semibold text-white shadow transition hover:scale-105"
+            >
+              Next Question →
+            </button>
+          </div>
+        </div>
+
+        <!-- Result Container -->
+        <div id="quizResult" class="hidden py-6 text-center">
+          <div class="mb-3 text-6xl">🎉❤️</div>
+          <h3 id="quizResultTitle" class="font-serif text-2xl font-bold text-roseDeep sm:text-3xl"></h3>
+          <p id="quizResultMsg" class="mx-auto mt-3 max-w-md text-sm text-rose-900/90 sm:text-base"></p>
+          <button
+            type="button"
+            onclick="restartQuiz()"
+            class="mt-6 rounded-full bg-roseMain px-6 py-2.5 text-sm font-semibold text-white shadow transition hover:bg-roseDeep"
+          >
+            Play Again ↻
+          </button>
+        </div>
+      </div>
+
+      <!-- EXTRA MINI GAMES -->
+      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <div class="text-center"><p class="text-xs font-bold uppercase tracking-[0.2em] text-rose-600">Mini game 01</p><h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep">Petal Pair 🌸</h3><p class="mt-2 text-sm text-rose-800/80">Find all six matching pairs. Fewer moves = sharper memory!</p></div>
+          <div class="mt-4 flex items-center justify-between text-sm font-semibold text-roseDeep"><span id="memoryMoves">Moves: 0</span><span id="memoryPairs">Pairs: 0 / 6</span></div>
+          <div id="memoryBoard" class="mt-4 grid grid-cols-4 gap-2" aria-label="Petal Pair memory game"></div>
+          <p id="memoryMessage" class="mt-4 min-h-6 text-center text-sm font-medium text-rose-700" aria-live="polite">Tap any two cards to begin!</p>
+          <div class="mt-3 text-center"><button id="memoryReset" type="button" class="rounded-full bg-roseMain px-5 py-2.5 text-sm font-semibold text-white shadow hover:bg-roseDeep">Shuffle & Play Again ↻</button></div>
+        </div>
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <div class="text-center"><p class="text-xs font-bold uppercase tracking-[0.2em] text-rose-600">Mini game 02</p><h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep">Lucky Bloom 🌷</h3><p class="mt-2 text-sm text-rose-800/80">Choose one mystery flower and reveal your cheerful little message.</p></div>
+          <div id="bloomChoices" class="mt-8 grid grid-cols-3 gap-3">
+            <button type="button" class="bloom-choice rounded-2xl border border-rose-200 bg-white/80 p-4 text-4xl transition hover:-translate-y-1 hover:bg-rose-50" aria-label="Choose flower one">🌷</button>
+            <button type="button" class="bloom-choice rounded-2xl border border-rose-200 bg-white/80 p-4 text-4xl transition hover:-translate-y-1 hover:bg-rose-50" aria-label="Choose flower two">🌼</button>
+            <button type="button" class="bloom-choice rounded-2xl border border-rose-200 bg-white/80 p-4 text-4xl transition hover:-translate-y-1 hover:bg-rose-50" aria-label="Choose flower three">🌹</button>
+          </div>
+          <p id="bloomMessage" class="mt-6 min-h-16 rounded-2xl bg-rose-50 p-4 text-center text-sm font-medium leading-6 text-rose-800" aria-live="polite">A little surprise is waiting inside one of these flowers…</p>
+          <div class="mt-3 text-center"><button id="bloomReset" type="button" class="rounded-full border border-rose-300 bg-white px-5 py-2.5 text-sm font-semibold text-roseDeep hover:bg-rose-50">Pick Another Flower ✨</button></div>
+        </div>
+      </div>
+
+      <!-- THREE NEW INTERACTIVE GAMES -->
+      <div class="mt-10 space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <div class="text-center"><p class="text-xs font-bold uppercase tracking-widest text-rose-600">Mini game 03</p><h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep">Truth or Dare 🎀</h3><p class="mt-2 text-sm text-rose-800/80">Pick a truth or a light-hearted dare. Skip anything you don't like!</p></div>
+          <div class="mt-5 flex flex-wrap justify-center gap-3"><button id="truthBtn" class="rounded-full bg-roseMain px-6 py-3 font-semibold text-white shadow">💬 Truth</button><button id="dareBtn" class="rounded-full bg-amber-400 px-6 py-3 font-semibold text-rose-950 shadow">✨ Dare</button></div>
+          <div id="todPrompt" class="mt-5 rounded-2xl bg-rose-50 p-5 text-center font-serif text-lg text-roseDeep" aria-live="polite">Choose Truth or Dare to get a fun prompt!</div>
+        </div>
+        <div class="glass-card rounded-3xl p-6 sm:p-8 text-center">
+          <p class="text-xs font-bold uppercase tracking-widest text-rose-600">Mini game 04</p><h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep">Spin the Wheel 🎡</h3><p class="mt-2 text-sm text-rose-800/80">Give it a spin and see your little surprise.</p>
+          <div id="wheelResult" class="mx-auto mt-5 flex h-32 w-32 items-center justify-center rounded-full border-8 border-white bg-gradient-to-br from-pink-200 via-rose-100 to-amber-100 text-4xl shadow-lg">🎀</div>
+          <button id="spinWheelBtn" class="mt-5 rounded-full bg-gradient-to-r from-roseMain to-roseDeep px-7 py-3 font-semibold text-white shadow">Spin the Wheel ✨</button><p id="wheelText" class="mt-4 min-h-7 font-medium text-roseDeep" aria-live="polite">Ready when you are!</p>
+        </div>
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <div class="text-center"><p class="text-xs font-bold uppercase tracking-widest text-rose-600">Mini game 05</p><h3 class="mt-2 font-serif text-2xl font-bold text-roseDeep">Who Knows Me Better? 🕵️</h3><p class="mt-2 text-sm text-rose-800/80">A playful quiz about Sonaaa. Choose an answer and check your score!</p></div>
+          <div class="mt-5"><p id="knowProgress" class="text-xs font-semibold text-rose-600">Question 1 of 5</p><h4 id="knowQuestion" class="mt-2 font-serif text-xl font-bold text-roseDeep"></h4><div id="knowOptions" class="mt-4 grid gap-2"></div><p id="knowFeedback" class="mt-3 min-h-6 text-sm font-medium text-roseDeep" aria-live="polite"></p><button id="knowNext" class="mt-3 rounded-full bg-roseMain px-6 py-2.5 font-semibold text-white">Next question →</button><p id="knowScore" class="mt-3 text-center font-semibold text-roseDeep"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXTRA CHAPTERS: expanded long-scroll storybook -->
+    <section id="memory-lane" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 page-section" data-page="love">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.28em] text-rose-700">A little memory lane</p>
+        <h2 class="mt-3 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">Small moments, lovely memories ✨</h2>
+        <p class="mt-4 text-sm leading-7 text-rose-900/75 sm:text-base">Some moments are simple, but they stay in our minds. Add your own dates and stories to make this chapter truly yours.</p>
+      </div>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <article class="rounded-3xl border border-rose-200 bg-white/75 p-6 shadow-lg backdrop-blur"><div class="text-3xl">🌷</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-rose-600">Chapter 01</p><h3 class="mt-2 font-serif text-xl font-bold">The beginning</h3><p class="mt-2 text-sm leading-6 text-rose-900/75">Write where or how your story began, and what made that day memorable.</p><div class="mt-4 rounded-2xl bg-rose-50 p-3 text-xs text-rose-700">Your date / memory goes here</div></article>
+        <article class="rounded-3xl border border-rose-200 bg-white/75 p-6 shadow-lg backdrop-blur"><div class="text-3xl">💌</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-rose-600">Chapter 02</p><h3 class="mt-2 font-serif text-xl font-bold">A favourite moment</h3><p class="mt-2 text-sm leading-6 text-rose-900/75">Add a funny conversation, a kind gesture, or a moment that always makes you smile.</p><div class="mt-4 rounded-2xl bg-rose-50 p-3 text-xs text-rose-700">Your date / memory goes here</div></article>
+        <article class="rounded-3xl border border-rose-200 bg-white/75 p-6 shadow-lg backdrop-blur"><div class="text-3xl">🌙</div><p class="mt-3 text-xs font-bold uppercase tracking-widest text-rose-600">Chapter 03</p><h3 class="mt-2 font-serif text-xl font-bold">A day to remember</h3><p class="mt-2 text-sm leading-6 text-rose-900/75">Describe a day that felt special, using your own words and details.</p><div class="mt-4 rounded-2xl bg-rose-50 p-3 text-xs text-rose-700">Your date / memory goes here</div></article>
+      </div>
+    </section>
+
+    <section id="little-things" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 page-section" data-page="love">
+      <div class="rounded-[2rem] border border-rose-200 bg-white/70 p-7 shadow-xl backdrop-blur sm:p-12">
+        <div class="text-center"><p class="text-xs font-bold uppercase tracking-[0.28em] text-rose-700">A collection of reasons</p><h2 class="mt-3 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">The little things that matter 💗</h2></div>
+        <div class="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">😊</span><h3 class="mt-2 font-semibold">Your smile</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">A simple smile can make an ordinary day feel brighter.</p></div>
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">🫶</span><h3 class="mt-2 font-semibold">Your kindness</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">The thoughtful little things never go unnoticed.</p></div>
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">✨</span><h3 class="mt-2 font-semibold">Your uniqueness</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">There is only one you, and that is something worth celebrating.</p></div>
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">🌼</span><h3 class="mt-2 font-semibold">The small talks</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">Even ordinary conversations can become favourite memories.</p></div>
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">🎀</span><h3 class="mt-2 font-semibold">Your little surprises</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">Unexpected happy moments make the day sweeter.</p></div>
+          <div class="rounded-2xl bg-rose-50 p-5"><span class="text-2xl">🌈</span><h3 class="mt-2 font-semibold">Being yourself</h3><p class="mt-1 text-sm leading-6 text-rose-900/75">You deserve to feel appreciated just as you are.</p></div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="playlist-note" class="mx-auto max-w-5xl px-4 py-14 sm:px-6 page-section" data-page="music">
+      <div class="rounded-[2rem] bg-gradient-to-br from-rose-900 via-rose-700 to-fuchsia-800 p-8 text-center text-white shadow-2xl sm:p-12">
+        <div class="text-4xl">🎧</div><p class="mt-3 text-xs font-bold uppercase tracking-[0.28em] text-rose-100">Our little soundtrack</p><h2 class="mt-3 font-serif text-3xl font-bold sm:text-5xl">Press play, take a pause</h2><p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-rose-50/90">The music player is already on this page. Tap play whenever you want a soft background tune. If the browser blocks autoplay, that is normal—start it with the play button.</p><a href="#music-banner" class="mt-7 inline-flex rounded-full bg-white px-6 py-3 text-sm font-bold text-rose-800 shadow-lg transition hover:-translate-y-0.5">Go to music player ↑</a>
+      </div>
+    </section>
+
+    <section id="future-plans" class="mx-auto max-w-5xl px-4 py-14 sm:px-6 page-section" data-page="love">
+      <div class="mb-8 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-rose-300">Together</p>
+        <h2 class="font-script text-5xl text-white">Our Future Plans 💍</h2>
+      </div>
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="glass-card rounded-3xl p-6 text-white"><div class="text-3xl">🎓</div><h3 class="mt-2 font-serif text-xl">First, Our Studies</h3><p class="mt-2 text-sm text-rose-100">We will finish our studies first, and then we will both find jobs.</p></div>
+        <div class="glass-card rounded-3xl p-6 text-white"><div class="text-3xl">💼</div><h3 class="mt-2 font-serif text-xl">Then, Our Careers</h3><p class="mt-2 text-sm text-rose-100">After I get a job, we will get married.</p></div>
+        <div class="glass-card rounded-3xl p-6 text-white"><div class="text-3xl">🙏</div><h3 class="mt-2 font-serif text-xl">With Our Parents' Blessings</h3><p class="mt-2 text-sm text-rose-100">We will marry with the permission and blessings of both our parents.</p></div>
+        <div class="glass-card rounded-3xl p-6 text-white"><div class="text-3xl">🏡</div><h3 class="mt-2 font-serif text-xl">Our Home</h3><p class="mt-2 text-sm text-rose-100">We will build a home together.</p></div>
+      </div>
+      <div class="glass-card mt-6 rounded-3xl p-7 text-center text-white">
+        <div class="text-4xl">👑</div>
+        <p class="mt-2 font-serif text-2xl">Rohit + Tanusree = Our Little Princess ❤️‍🩹</p>
+        <p class="mt-2 text-sm text-rose-100">I want a little daughter with you, someone who has your smile and our love.</p>
+      </div>
+      <p class="mt-8 text-center font-script text-4xl text-rose-200">You are my future wife. 💖</p>
+    </section>
+
+    <section id="message-box" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 page-section" data-page="love">
+      <div class="rounded-[2rem] border border-rose-200 bg-white/80 p-7 text-center shadow-xl backdrop-blur sm:p-12"><div class="text-4xl">📝</div><p class="mt-3 text-xs font-bold uppercase tracking-[0.28em] text-rose-700">One last note</p><h2 class="mt-3 font-serif text-3xl font-bold text-roseDeep sm:text-5xl">A page that keeps growing</h2><p class="mx-auto mt-5 max-w-2xl text-sm leading-8 text-rose-900/80 sm:text-base">This website is a small collection of words, music, photos, and memories. Add new moments whenever you like, keep the messages honest, and let every page tell a story in your own voice.</p><div class="mx-auto mt-7 max-w-xl rounded-2xl border border-dashed border-rose-300 bg-rose-50/80 p-5"><p class="font-serif text-xl italic text-roseDeep">“The best memories are the ones we make together.”</p><p class="mt-2 text-xs text-rose-700">— A little reminder</p></div><a href="#top" class="mt-8 inline-flex rounded-full bg-rose-700 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-rose-900">Back to the beginning ↑</a></div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer data-page="home" class="page-section relative z-10 mt-8 border-t border-rose-200/70 bg-white/45 px-4 py-10 text-center backdrop-blur-md">
+    <p class="font-script text-4xl text-roseDeep">Forever yours, Rohit Gope ❤️</p>
+    <p class="mt-2 text-sm font-medium text-rose-900/80">A little storybook made for Tanusree Ghosh (sonaaa ❤️‍🩹)</p>
+    <p class="mt-1 text-xs text-rose-800/60">From Class IX to forever • Cooch Behar to my heart</p>
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-3 text-sm">
+      <a href="https://www.instagram.com/_.tanu.__uuuu/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/70 px-4 py-2 font-semibold text-rose-800 shadow-sm transition hover:bg-rose-50" aria-label="Open her Instagram profile">📷 Her Instagram · @_.tanu.__uuuu</a>
+      <a href="https://www.instagram.com/_zxw_error/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/70 px-4 py-2 font-semibold text-rose-800 shadow-sm transition hover:bg-rose-50" aria-label="Open my Instagram profile">📷 My Instagram · @_zxw_error</a>
+    </div>
+  </footer>
+
+  <!-- FLOATING MUSIC PLAYER WIDGET (BOTTOM RIGHT) -->
+  <div class="fixed bottom-4 right-4 z-50 flex items-center gap-2.5 rounded-full border border-white/80 bg-white/95 px-3.5 py-2 shadow-2xl backdrop-blur-lg sm:gap-3 sm:px-4 sm:py-2.5">
+    <button
+      type="button"
+      onclick="togglePlayPause()"
+      class="play-toggle-btn flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-roseMain to-roseDeep text-sm font-bold text-white shadow transition hover:scale-105 active:scale-95"
+      aria-label="Play or pause music"
+    >
+      <span class="play-icon">▶</span>
+    </button>
+    <div class="max-w-[125px] sm:max-w-[165px]">
+      <p id="floatTrackTitle" class="truncate text-xs font-bold text-roseDeep">Tere Hawaale</p>
+      <p id="floatTrackSub" class="truncate text-[10px] text-rose-800/70">Tap play or upload</p>
+    </div>
+    <button
+      type="button"
+      onclick="document.getElementById('mp3UploadInput').click()"
+      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-xs text-roseDeep transition hover:bg-rose-200"
+      title="Upload MP3 from Phone"
+      aria-label="Upload MP3 from Phone"
+    >
+      📁
+    </button>
+    <div id="eqVisualizer" class="eq-paused flex h-5 items-end gap-0.5 pr-1" aria-hidden="true">
+      <div class="eq-bar" style="animation-delay: 0s;"></div>
+      <div class="eq-bar" style="animation-delay: 0.2s;"></div>
+      <div class="eq-bar" style="animation-delay: 0.4s;"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX POPUP FOR PHOTOS -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+    onclick="closeLightbox(event)"
+  >
+    <div class="relative max-h-[90vh] max-w-2xl overflow-hidden rounded-3xl bg-white p-3 shadow-2xl">
+      <button
+        type="button"
+        onclick="forceCloseLightbox()"
+        class="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-lg font-bold text-roseDeep shadow hover:bg-roseMain hover:text-white"
+        aria-label="Close photo preview"
+      >
+        ✕
+      </button>
+      <img id="lightboxImg" src="" alt="Preview" class="max-h-[75vh] w-full rounded-2xl object-contain" />
+      <p id="lightboxCaption" class="py-3 text-center font-script text-2xl text-roseDeep"></p>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================
+    // 2. BUILT-IN MUSIC PLAYER, MP3 UPLOAD, SEEK & VOLUME
+    // =========================================================
+    const bgAudio = document.getElementById("bgMusic");
+    const mp3UploadInput = document.getElementById("mp3UploadInput");
+    const bannerTrackTitle = document.getElementById("bannerTrackTitle");
+    const bannerTrackStatus = document.getElementById("bannerTrackStatus");
+    const floatTrackTitle = document.getElementById("floatTrackTitle");
+    const floatTrackSub = document.getElementById("floatTrackSub");
+    const eqVisualizer = document.getElementById("eqVisualizer");
+    const vinylDisc = document.getElementById("vinylDisc");
+    const seekSlider = document.getElementById("seekSlider");
+    const currentTimeLabel = document.getElementById("currentTimeLabel");
+    const durationLabel = document.getElementById("durationLabel");
+    const volumeSlider = document.getElementById("volumeSlider");
+    const volumeLabel = document.getElementById("volumeLabel");
+    const muteToggleBtn = document.getElementById("muteToggleBtn");
+    const loopToggleBtn = document.getElementById("loopToggleBtn");
+    const audioSourceBadge = document.getElementById("audioSourceBadge");
+    const audioDiagDetails = document.getElementById("audioDiagDetails");
+    const tapForSoundBtn = document.getElementById("tapForSoundBtn");
+    const bannerUnlockBtn = document.getElementById("bannerUnlockBtn");
+
+    let isPlaying = false;
+    let isSeeking = false;
+    let isCustomUpload = false;
+    let isFallbackChimeActive = false;
+    let currentObjectUrl = null;
+    let lastVolume = 1.0;
+    let mediaErrorLabel = "none";
+
+    // Web Audio API gentle romantic chime/pad fallback (ONLY when song.mp3 fails)
+    let chimeCtx = null;
+    let chimeInterval = null;
+
+    function startFallbackChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!chimeCtx) chimeCtx = new AudioCtx();
+        if (chimeCtx.state === "suspended") chimeCtx.resume();
+        if (chimeInterval) clearInterval(chimeInterval);
+
+        const notes = [261.63, 329.63, 392.0, 493.88, 523.25, 392.0]; // Cmaj7 gentle arpeggio
+        let step = 0;
+
+        const playNote = () => {
+          if (!isFallbackChimeActive || !chimeCtx) return;
+          const now = chimeCtx.currentTime;
+          const osc = chimeCtx.createOscillator();
+          const gain = chimeCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(notes[step % notes.length], now);
+          step++;
+
+          const vol = bgAudio.muted ? 0 : Math.max(0.001, bgAudio.volume * 0.08);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(vol, now + 0.18);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.9);
+
+          osc.connect(gain);
+          gain.connect(chimeCtx.destination);
+          osc.start(now);
+          osc.stop(now + 2.0);
+        };
+
+        isFallbackChimeActive = true;
+        playNote();
+        chimeInterval = setInterval(playNote, 1450);
+        isPlaying = true;
+        updateDiagnostics("Fallback Chime (song.mp3 missing/error)");
+        updateMusicUI();
+      } catch (err) {
+        updateDiagnostics("Chime error: " + (err && err.message ? err.message : "blocked"));
+      }
+    }
+
+    function stopFallbackChime() {
+      isFallbackChimeActive = false;
+      if (chimeInterval) {
+        clearInterval(chimeInterval);
+        chimeInterval = null;
+      }
+      if (chimeCtx && chimeCtx.state === "running") {
+        chimeCtx.suspend().catch(() => {});
+      }
+    }
+
+    function getMediaErrorText(err) {
+      if (!err) return "none";
+      const map = {
+        1: "MEDIA_ERR_ABORTED (1)",
+        2: "404/Network Error (2)",
+        3: "Codec/Decode Error (3)",
+        4: "Format/404 Not Found (4)",
+      };
+      return map[err.code] || `Code ${err.code}`;
+    }
+
+    function updateDiagnostics(sourceLabel) {
+      const srcVal = bgAudio.currentSrc || bgAudio.getAttribute("src") || "./song.mp3";
+      if (sourceLabel) {
+        audioSourceBadge.textContent = `Source: ${sourceLabel}`;
+      } else if (isCustomUpload) {
+        audioSourceBadge.textContent = "Source: Uploaded MP3 (Local)";
+      } else if (isFallbackChimeActive) {
+        audioSourceBadge.textContent = "Source: Fallback Chime (song.mp3 missing/error)";
+      } else {
+        audioSourceBadge.textContent = "Source: song.mp3";
+      }
+      audioDiagDetails.textContent = `readyState=${bgAudio.readyState} | src=${srcVal} | err=${mediaErrorLabel}`;
+    }
+
+    // Initialize default volume to 1.0 (unmuted)
+    bgAudio.muted = false;
+    bgAudio.volume = 1.0;
+    bgAudio.loop = true;
+    updateDiagnostics("song.mp3");
+
+    function formatTime(seconds) {
+      if (!isFinite(seconds) || seconds < 0) return "0:00";
+      const mins = Math.floor(seconds / 60);
+      const secs = Math.floor(seconds % 60);
+      return `${mins}:${secs < 10 ? "0" : ""}${secs}`;
+    }
+
+    function updateMusicUI() {
+      const icons = document.querySelectorAll(".play-icon");
+      const labels = document.querySelectorAll(".play-label");
+      icons.forEach((icon) => (icon.textContent = isPlaying ? "⏸" : "▶"));
+      labels.forEach((label) => (label.textContent = isPlaying ? "Pause" : "Play"));
+
+      if (isPlaying) {
+        eqVisualizer.classList.remove("eq-paused");
+        vinylDisc.classList.remove("vinyl-paused");
+        floatTrackSub.textContent = isFallbackChimeActive ? "Fallback chime" : "Playing now ❤️";
+        if (tapForSoundBtn) tapForSoundBtn.classList.add("hidden");
+        if (bannerUnlockBtn) bannerUnlockBtn.classList.add("hidden");
+      } else {
+        eqVisualizer.classList.add("eq-paused");
+        vinylDisc.classList.add("vinyl-paused");
+        floatTrackSub.textContent = isCustomUpload || bgAudio.readyState > 0 ? "Paused" : "Tap for sound";
+      }
+    }
+
+    function forceUnmuteMaxVolume() {
+      bgAudio.muted = false;
+      if (bgAudio.volume === 0) {
+        bgAudio.volume = 1.0;
+      }
+      lastVolume = bgAudio.volume;
+      updateVolumeUI();
+    }
+
+    // Android-friendly MP3 Upload Handler
+    mp3UploadInput.addEventListener("change", (event) => {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      stopFallbackChime();
+      if (currentObjectUrl) {
+        URL.revokeObjectURL(currentObjectUrl);
+      }
+
+      currentObjectUrl = URL.createObjectURL(file);
+      isCustomUpload = true;
+      mediaErrorLabel = "none";
+      bgAudio.src = currentObjectUrl;
+      bgAudio.load();
+      forceUnmuteMaxVolume();
+
+      const cleanName = file.name.replace(/\.[^/.]+$/, "").replace(/[_]+/g, " ");
+      bannerTrackTitle.textContent = cleanName;
+      bannerTrackStatus.textContent = "Loaded from your phone! Playing now ❤️";
+      floatTrackTitle.textContent = cleanName;
+
+      seekSlider.value = 0;
+      currentTimeLabel.textContent = "0:00";
+      updateDiagnostics("Uploaded MP3 (Local)");
+
+      bgAudio
+        .play()
+        .then(() => {
+          isPlaying = true;
+          updateMusicUI();
+          updateDiagnostics("Uploaded MP3 (Local)");
+        })
+        .catch((err) => {
+          isPlaying = false;
+          mediaErrorLabel = err && err.name ? err.name : "PlayBlocked";
+          bannerTrackStatus.textContent = "Song loaded! Tap Play to start listening ❤️";
+          updateMusicUI();
+          updateDiagnostics("Uploaded MP3 (Local)");
+        });
+    });
+
+    async function unlockAndPlayAudio() {
+      forceUnmuteMaxVolume();
+      if (isCustomUpload) {
+        try {
+          await bgAudio.play();
+          isPlaying = true;
+          updateDiagnostics("Uploaded MP3 (Local)");
+          updateMusicUI();
+          return;
+        } catch (err) {
+          mediaErrorLabel = err && err.name ? err.name : "PlayBlocked";
+        }
+      }
+
+      // Try real song.mp3 first
+      try {
+        if (!bgAudio.currentSrc && !bgAudio.getAttribute("src")) {
+          bgAudio.src = "./song.mp3";
+          bgAudio.load();
+        }
+        await bgAudio.play();
+        stopFallbackChime();
+        isPlaying = true;
+        mediaErrorLabel = "none";
+        bannerTrackTitle.textContent = "Tere Hawaale (Slowed Reverb) – Arijit Singh";
+        floatTrackTitle.textContent = "Tere Hawaale";
+        bannerTrackStatus.textContent = "Playing real song.mp3 ❤️";
+        updateDiagnostics("song.mp3 (Real Audio)");
+        updateMusicUI();
+      } catch (err) {
+        mediaErrorLabel = getMediaErrorText(bgAudio.error) !== "none"
+          ? getMediaErrorText(bgAudio.error)
+          : (err && err.name ? err.name : "PlayBlocked");
+        bannerTrackStatus.textContent =
+          "song.mp3 not found/blocked — playing gentle romantic chime fallback (pick MP3 anytime).";
+        startFallbackChime();
+      }
+    }
+
+    function togglePlayPause() {
+      forceUnmuteMaxVolume();
+      if (isFallbackChimeActive) {
+        stopFallbackChime();
+        isPlaying = false;
+        updateMusicUI();
+        return;
+      }
+      if (bgAudio.paused) {
+        unlockAndPlayAudio();
+      } else {
+        bgAudio.pause();
+        isPlaying = false;
+        updateMusicUI();
+      }
+    }
+
+    // First-touch / first-click unlock on Android Chrome
+    let hasUnlockedOnce = false;
+    function handleFirstGestureUnlock() {
+      if (hasUnlockedOnce) return;
+      hasUnlockedOnce = true;
+      forceUnmuteMaxVolume();
+      if (!isPlaying && bgAudio.paused) {
+        unlockAndPlayAudio();
+      }
+    }
+    document.addEventListener("pointerdown", handleFirstGestureUnlock, { once: true, passive: true });
+    document.addEventListener("touchstart", handleFirstGestureUnlock, { once: true, passive: true });
+
+    // Progress / Seek Bar Sync
+    bgAudio.addEventListener("loadedmetadata", () => {
+      durationLabel.textContent = formatTime(bgAudio.duration);
+      updateDiagnostics(isCustomUpload ? "Uploaded MP3 (Local)" : "song.mp3");
+    });
+
+    bgAudio.addEventListener("canplay", () => {
+      updateDiagnostics(isCustomUpload ? "Uploaded MP3 (Local)" : "song.mp3");
+    });
+
+    bgAudio.addEventListener("timeupdate", () => {
+      if (!isSeeking && isFinite(bgAudio.duration) && bgAudio.duration > 0) {
+        const percent = (bgAudio.currentTime / bgAudio.duration) * 100;
+        seekSlider.value = percent;
+        currentTimeLabel.textContent = formatTime(bgAudio.currentTime);
+        durationLabel.textContent = formatTime(bgAudio.duration);
+      }
+    });
+
+    seekSlider.addEventListener("input", () => {
+      isSeeking = true;
+      if (isFinite(bgAudio.duration) && bgAudio.duration > 0) {
+        const previewTime = (seekSlider.value / 100) * bgAudio.duration;
+        currentTimeLabel.textContent = formatTime(previewTime);
+      }
+    });
+
+    seekSlider.addEventListener("change", () => {
+      if (isFinite(bgAudio.duration) && bgAudio.duration > 0) {
+        bgAudio.currentTime = (seekSlider.value / 100) * bgAudio.duration;
+      }
+      isSeeking = false;
+    });
+
+    // Volume Slider & Mute Toggle
+    function updateVolumeUI() {
+      const pct = bgAudio.muted ? 0 : Math.round(bgAudio.volume * 100);
+      volumeSlider.value = pct;
+      volumeLabel.textContent = `${pct}%`;
+      if (pct === 0) {
+        muteToggleBtn.textContent = "🔇";
+      } else if (pct < 50) {
+        muteToggleBtn.textContent = "🔉";
+      } else {
+        muteToggleBtn.textContent = "🔊";
+      }
+    }
+
+    volumeSlider.addEventListener("input", () => {
+      const newVol = Number(volumeSlider.value) / 100;
+      bgAudio.volume = newVol;
+      bgAudio.muted = newVol === 0;
+      if (newVol > 0) lastVolume = newVol;
+      updateVolumeUI();
+    });
+
+    function toggleMute() {
+      if (bgAudio.muted || bgAudio.volume === 0) {
+        bgAudio.muted = false;
+        bgAudio.volume = lastVolume > 0 ? lastVolume : 1.0;
+      } else {
+        lastVolume = bgAudio.volume;
+        bgAudio.muted = true;
+      }
+      updateVolumeUI();
+    }
+
+    // Loop Toggle
+    function toggleLoop() {
+      bgAudio.loop = !bgAudio.loop;
+      loopToggleBtn.textContent = bgAudio.loop ? "🔁 Loop: On" : "🔁 Loop: Off";
+      loopToggleBtn.classList.toggle("bg-rose-100", bgAudio.loop);
+      loopToggleBtn.classList.toggle("bg-white", !bgAudio.loop);
+    }
+
+    bgAudio.addEventListener("error", () => {
+      mediaErrorLabel = getMediaErrorText(bgAudio.error);
+      if (!isCustomUpload) {
+        bannerTrackStatus.textContent =
+          "song.mp3 failed to load (404 or codec). Tap 'Tap for Sound' for fallback chime or pick an MP3.";
+        isPlaying = false;
+        updateDiagnostics("Fallback Chime Ready (song.mp3 error)");
+        updateMusicUI();
+      } else {
+        updateDiagnostics("Uploaded MP3 Error");
+      }
+    });
+
+    bgAudio.addEventListener("pause", () => {
+      if (!isFallbackChimeActive) {
+        isPlaying = false;
+        updateMusicUI();
+      }
+    });
+    bgAudio.addEventListener("play", () => {
+      stopFallbackChime();
+      bgAudio.muted = false;
+      isPlaying = true;
+      updateDiagnostics(isCustomUpload ? "Uploaded MP3 (Local)" : "song.mp3 (Real Audio)");
+      updateMusicUI();
+    });
+    bgAudio.addEventListener("ended", () => {
+      if (!bgAudio.loop && !isFallbackChimeActive) {
+        isPlaying = false;
+        updateMusicUI();
+      }
+    });
+
+    updateVolumeUI();
+
+    // =========================================================
+    // 3. LIVE DAYS-SINCE-BIRTH COUNTER (12.12.2009)
+    // =========================================================
+    function updateBirthdayCounter() {
+      const birthDate = new Date("2009-12-12T00:00:00");
+      const now = new Date();
+      const diffMs = now - birthDate;
+      if (diffMs < 0) return;
+
+      const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+      const years = Math.floor(totalDays / 365.25);
+      const hours = Math.floor((diffMs / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diffMs / (1000 * 60)) % 60);
+      const secs = Math.floor((diffMs / 1000) % 60);
+
+      document.getElementById("daysCounter").textContent = `${totalDays.toLocaleString()} Days`;
+      document.getElementById("ageCounter").textContent =
+        `${years} yrs • ${hours}h ${mins}m ${secs}s of pure magic`;
+      const heroBadge = document.getElementById("heroDaysBadge");
+      if (heroBadge) {
+        heroBadge.textContent = `⏳ ${totalDays.toLocaleString()} Days of Sonaaa`;
+      }
+    }
+    updateBirthdayCounter();
+    setInterval(updateBirthdayCounter, 1000);
+
+    // =========================================================
+    // 4. PHOTO GALLERY UPLOAD, FALLBACK & LIGHTBOX
+    // =========================================================
+    function handlePhotoFallback(imgEl) {
+      if (imgEl.dataset.fallbackApplied) return;
+      imgEl.dataset.fallbackApplied = "true";
+      const fallback = imgEl.getAttribute("data-fallback");
+      if (fallback) imgEl.src = fallback;
+    }
+
+    function previewPhoto(event, imgId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const imgEl = document.getElementById(imgId);
+        imgEl.dataset.fallbackApplied = "";
+        imgEl.src = e.target.result;
+        try { localStorage.setItem("sonaaa_saved_" + imgId, e.target.result); } catch (err) {
+          alert("This photo is too large to save in this browser. Please use a smaller image.");
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Restore locally uploaded photos only after the private gallery is unlocked.
+    function restoreSavedPhotosAfterUnlock() {
+      ["galleryImg1", "galleryImg2", "galleryImg3", "galleryImg4", "galleryImg5"].forEach((imgId) => {
+        try {
+          const saved = localStorage.getItem("sonaaa_saved_" + imgId);
+          if (saved) document.getElementById(imgId).src = saved;
+        } catch (err) { /* Keep the bundled photo or empty slot. */ }
+      });
+    }
+
+    const permanentSongSelect = document.getElementById("permanentSongSelect");
+    if (permanentSongSelect) {
+      permanentSongSelect.addEventListener("change", () => {
+        const audio = document.getElementById("bgMusic");
+        const title = document.getElementById("bannerTrackTitle");
+        const status = document.getElementById("bannerTrackStatus");
+        if (permanentSongSelect.value === "none") {
+          audio.pause();
+          audio.removeAttribute("src");
+          audio.querySelectorAll("source").forEach((source) => source.removeAttribute("src"));
+          audio.load();
+          if (title) title.textContent = "No song selected";
+          if (status) status.textContent = "Music is off. Choose a song whenever you want ❤️";
+          return;
+        }
+        audio.src = "./" + permanentSongSelect.value;
+        audio.load();
+        if (title) title.textContent = permanentSongSelect.options[permanentSongSelect.selectedIndex].text;
+        if (status) status.textContent = "Song selected — tap Play to start listening ❤️";
+        audio.play().then(() => {
+          if (status) status.textContent = "Now playing ❤️";
+        }).catch(() => {
+          if (status) status.textContent = "Song selected — tap Play to start listening ❤️";
+        });
+      });
+    }
+
+
+    (function () {
+      const page = document.getElementById("playlistPage");
+      const list = document.getElementById("playlistItems");
+      const sel = document.getElementById("permanentSongSelect");
+      if (!page || !list || !sel) return;
+      function render() {
+        list.innerHTML = "";
+        Array.from(sel.options).forEach((opt, n) => {
+          const li = document.createElement("li");
+          const b = document.createElement("button");
+          b.type = "button";
+          const none = opt.value === "none";
+          const active = sel.value === opt.value;
+          b.className = "flex w-full items-center gap-3 rounded-2xl border px-4 py-3 text-left transition active:scale-[0.98] " + (active ? "border-rose-300 bg-rose-600/50" : "border-rose-300/30 bg-white/10");
+          b.innerHTML = '<span class="text-xl">' + (none ? "🔇" : active ? "▶️" : "🎵") + '</span><span class="flex-1 text-sm font-semibold"></span>' + (none ? "" : '<span class="text-xs text-rose-200">#' + (n + 1) + "</span>");
+          b.querySelector(".flex-1").textContent = opt.text;
+          b.addEventListener("click", () => {
+            sel.value = opt.value;
+            sel.dispatchEvent(new Event("change"));
+            close();
+          });
+          li.appendChild(b);
+          list.appendChild(li);
+        });
+      }
+      function open() { render(); page.classList.remove("hidden"); page.classList.add("flex"); }
+      function close() { page.classList.add("hidden"); page.classList.remove("flex"); }
+      document.getElementById("openPlaylistBtn").addEventListener("click", open);
+      document.getElementById("closePlaylistBtn").addEventListener("click", close);
+    })();
+
+    const lightboxModal = document.getElementById("lightboxModal");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+
+    function openLightbox(imgId, caption) {
+      lightboxImg.src = document.getElementById(imgId).src;
+      lightboxCaption.textContent = caption;
+      lightboxModal.classList.remove("hidden");
+      lightboxModal.classList.add("flex");
+    }
+
+    function closeLightbox(event) {
+      if (event.target === lightboxModal) {
+        forceCloseLightbox();
+      }
+    }
+
+    function forceCloseLightbox() {
+      lightboxModal.classList.add("hidden");
+      lightboxModal.classList.remove("flex");
+    }
+
+    // =========================================================
+    // 5. INTERACTIVE ROMANTIC QUIZ & CONFETTI BURST
+    // =========================================================
+    const quizData = [
+      {
+        question: "Where did our beautiful journey begin?",
+        options: ["Class IX", "College", "Online game", "At a wedding"],
+        answer: 0,
+        note: "Yes! Class IX — where I started as your only friend and fell deeply in love with you.",
+      },
+      {
+        question: "What is the cutest nickname I call you?",
+        options: ["Princess", "Sonaaa ❤️‍🩹", "Cutiepie", "Sweetheart"],
+        answer: 1,
+        note: "Always myyy sonaa❤️‍🩹😘🥰!",
+      },
+      {
+        question: "When is the most special day of the year?",
+        options: ["14.02.2009", "01.01.2010", "12.12.2009", "25.12.2009"],
+        answer: 2,
+        note: "12.12.2009 — the day the most amazing girl came into this world!",
+      },
+      {
+        question: "Where is your permanent home?",
+        options: ["Kolkata", "Delhi", "Cooch Behar & Rohit's heart ❤️", "Mumbai"],
+        answer: 2,
+        note: "Cooch Behar on the map, and forever inside my heart ❤️",
+      },
+    ];
+
+    let currentQ = 0;
+    let score = 0;
+    let answered = false;
+
+    const quizProgress = document.getElementById("quizProgress");
+    const quizScoreBadge = document.getElementById("quizScoreBadge");
+    const quizQuestion = document.getElementById("quizQuestion");
+    const quizOptions = document.getElementById("quizOptions");
+    const quizFeedback = document.getElementById("quizFeedback");
+    const quizNextBtn = document.getElementById("quizNextBtn");
+    const quizBody = document.getElementById("quizBody");
+    const quizResult = document.getElementById("quizResult");
+
+    function loadQuestion() {
+      answered = false;
+      const item = quizData[currentQ];
+      quizProgress.textContent = `Question ${currentQ + 1} of ${quizData.length}`;
+      quizScoreBadge.textContent = `Score: ${score} / ${quizData.length}`;
+      quizQuestion.textContent = item.question;
+      quizFeedback.classList.add("hidden");
+      quizNextBtn.classList.add("hidden");
+      quizOptions.innerHTML = "";
+
+      item.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className =
+          "w-full rounded-2xl border border-rose-200 bg-white/80 px-5 py-3.5 text-left text-sm font-medium text-rose-950 transition hover:border-roseMain hover:bg-rose-50 sm:text-base";
+        btn.textContent = opt;
+        btn.addEventListener("click", () => selectOption(idx, btn));
+        quizOptions.appendChild(btn);
+      });
+    }
+
+    function selectOption(selectedIdx, selectedBtn) {
+      if (answered) return;
+      answered = true;
+      const item = quizData[currentQ];
+      const allBtns = quizOptions.querySelectorAll("button");
+
+      allBtns.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === item.answer) {
+          btn.classList.add("border-emerald-500", "bg-emerald-50", "text-emerald-900", "font-semibold");
+        }
+      });
+
+      quizFeedback.classList.remove("hidden", "bg-emerald-50", "text-emerald-800", "bg-rose-100", "text-roseDeep");
+      if (selectedIdx === item.answer) {
+        score++;
+        quizScoreBadge.textContent = `Score: ${score} / ${quizData.length}`;
+        quizFeedback.classList.add("bg-emerald-50", "text-emerald-800");
+        quizFeedback.textContent = `🎉 Correct! ${item.note}`;
+      } else {
+        selectedBtn.classList.add("border-roseMain", "bg-rose-100", "text-roseDeep");
+        quizFeedback.classList.add("bg-rose-100", "text-roseDeep");
+        quizFeedback.textContent = `Awww almost! ${item.note}`;
+      }
+
+      quizNextBtn.textContent = currentQ < quizData.length - 1 ? "Next Question →" : "See Your Surprise 💖";
+      quizNextBtn.classList.remove("hidden");
+    }
+
+    quizNextBtn.addEventListener("click", () => {
+      currentQ++;
+      if (currentQ < quizData.length) {
+        loadQuestion();
+      } else {
+        showQuizResult();
+      }
+    });
+
+    function showQuizResult() {
+      quizBody.classList.add("hidden");
+      quizResult.classList.remove("hidden");
+      document.getElementById("quizResultTitle").textContent =
+        `You scored ${score} out of ${quizData.length}, sonaaa! ❤️‍🩹`;
+      document.getElementById("quizResultMsg").textContent =
+        score === quizData.length
+          ? "Perfect score! You know our story by heart—just like you own mine. I love you deeply and I will marry you one day! 💍"
+          : "No matter the score, you are already 100% the winner of my heart. I will never leave you, my cutee! ❤️";
+      launchConfettiBurst();
+    }
+
+    function restartQuiz() {
+      currentQ = 0;
+      score = 0;
+      quizResult.classList.add("hidden");
+      quizBody.classList.remove("hidden");
+      loadQuestion();
+    }
+
+    function launchConfettiBurst() {
+      const icons = ["❤️", "💖", "🌹", "✨", "🎉", "💕"];
+      for (let i = 0; i < 40; i++) {
+        const piece = document.createElement("span");
+        piece.className = "confetti-piece";
+        piece.textContent = icons[Math.floor(Math.random() * icons.length)];
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.fontSize = 18 + Math.random() * 16 + "px";
+        piece.style.animationDuration = 2.5 + Math.random() * 2.5 + "s";
+        piece.style.animationDelay = Math.random() * 0.4 + "s";
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 5500);
+      }
+    }
+
+    // =========================================================
+    // 5B. PETAL PAIR + LUCKY BLOOM MINI GAMES
+    // =========================================================
+    (() => {
+      const board = document.getElementById("memoryBoard");
+      if (!board) return;
+      const symbols = ["🌷", "🌼", "🌹", "🌻", "🪻", "🌺"];
+      const movesLabel = document.getElementById("memoryMoves");
+      const pairsLabel = document.getElementById("memoryPairs");
+      const message = document.getElementById("memoryMessage");
+      let first = null, lock = false, moves = 0, pairs = 0;
+      function startMemoryGame() {
+        board.innerHTML = ""; first = null; lock = false; moves = 0; pairs = 0;
+        movesLabel.textContent = "Moves: 0"; pairsLabel.textContent = "Pairs: 0 / 6";
+        message.textContent = "Tap any two cards to begin!";
+        const deck = [...symbols, ...symbols].sort(() => Math.random() - 0.5);
+        deck.forEach((symbol, index) => {
+          const card = document.createElement("button");
+          card.type = "button"; card.dataset.symbol = symbol; card.dataset.index = String(index);
+          card.className = "aspect-square rounded-xl border border-rose-200 bg-gradient-to-br from-rose-100 to-amber-50 text-2xl sm:text-3xl shadow-sm transition hover:scale-105";
+          card.textContent = "❔"; card.setAttribute("aria-label", "Hidden flower card");
+          card.addEventListener("click", () => {
+            if (lock || card.classList.contains("matched") || card === first) return;
+            card.textContent = symbol; card.setAttribute("aria-label", symbol);
+            card.classList.add("bg-white");
+            if (!first) { first = card; return; }
+            moves++; movesLabel.textContent = `Moves: ${moves}`;
+            if (first.dataset.symbol === card.dataset.symbol) {
+              first.classList.add("matched", "border-emerald-300"); card.classList.add("matched", "border-emerald-300");
+              first.disabled = true; card.disabled = true; first = null; pairs++;
+              pairsLabel.textContent = `Pairs: ${pairs} / 6`;
+              if (pairs === 6) message.textContent = `Amazing! All six pairs found in ${moves} moves. 🌸`;
+              else message.textContent = "A lovely match! Find the next pair. ✨";
+            } else {
+              const previous = first; first = null; lock = true;
+              message.textContent = "Not a pair this time — try again!";
+              window.setTimeout(() => {
+                [previous, card].forEach(el => { el.textContent = "❔"; el.setAttribute("aria-label", "Hidden flower card"); el.classList.remove("bg-white"); });
+                lock = false;
+              }, 750);
+            }
+          });
+          board.appendChild(card);
+        });
+      }
+      document.getElementById("memoryReset").addEventListener("click", startMemoryGame);
+      startMemoryGame();
+
+      const fortunes = [
+        "🌟 Your kindness can brighten an ordinary day. Keep being wonderfully you!",
+        "🌈 A tiny happy surprise may be closer than you think. Stay curious!",
+        "🌻 Keep growing at your own pace — every little step counts.",
+        "🦋 Today is a fresh page. Fill it with something that makes you smile.",
+        "💛 Your laugh is a lovely reminder that simple moments matter."
+      ];
+      const bloomButtons = [...document.querySelectorAll(".bloom-choice")];
+      const bloomMessage = document.getElementById("bloomMessage");
+      function resetBloom() {
+        bloomButtons.forEach((btn, i) => { btn.disabled = false; btn.textContent = ["🌷", "🌼", "🌹"][i]; btn.classList.remove("ring-2", "ring-rose-400", "opacity-60"); });
+        bloomMessage.textContent = "A little surprise is waiting inside one of these flowers…";
+      }
+      bloomButtons.forEach(btn => btn.addEventListener("click", () => {
+        if (btn.disabled) return;
+        btn.disabled = true; btn.textContent = "✨"; btn.classList.add("ring-2", "ring-rose-400");
+        bloomButtons.forEach(other => { if (other !== btn) { other.disabled = true; other.classList.add("opacity-60"); } });
+        bloomMessage.textContent = fortunes[Math.floor(Math.random() * fortunes.length)];
+      }));
+      document.getElementById("bloomReset").addEventListener("click", resetBloom);
+    })();
+
+    // =========================================================
+    // 6. FLOATING AMBIENT HEARTS & TOGGLE BUTTON
+    // =========================================================
+    const particlesContainer = document.getElementById("particles-container");
+    const toggleParticlesBtn = document.getElementById("toggleParticlesBtn");
+    let heartsEnabled = true;
+
+    function spawnFloatingHeart() {
+      if (!heartsEnabled || !particlesContainer) return;
+      const heart = document.createElement("span");
+      const symbols = ["❤️", "💖", "💗", "💓", "🌹", "✨"];
+      heart.className = "floating-heart";
+      heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = 14 + Math.random() * 14 + "px";
+      const duration = 6 + Math.random() * 6;
+      heart.style.animationDuration = duration + "s";
+      particlesContainer.appendChild(heart);
+      setTimeout(() => heart.remove(), duration * 1000);
+    }
+
+    let heartInterval = setInterval(spawnFloatingHeart, 900);
+    spawnFloatingHeart();
+
+    if (toggleParticlesBtn) {
+      toggleParticlesBtn.addEventListener("click", () => {
+        heartsEnabled = !heartsEnabled;
+        toggleParticlesBtn.textContent = heartsEnabled ? "✨ Hearts: On" : "✨ Hearts: Off";
+        if (!heartsEnabled && particlesContainer) {
+          particlesContainer.innerHTML = "";
+        }
+      });
+    }
+
+
+    // Independent page-style sections: only the selected section is shown.
+    const pageButtons = document.querySelectorAll('[data-page-target]');
+    const pageSections = document.querySelectorAll('.page-section[data-page]');
+    const pageAliases = { hero: 'home', quiz: 'game', story: 'love', letter: 'love',
+      promises: 'love', 'memory-lane': 'love', 'little-things': 'love',
+      'message-box': 'love', 'music-banner': 'music', 'playlist-note': 'music',
+      gallery: 'photos', scrapbook: 'photos' };
+    function showPage(page, updateHash = true) {
+      const valid = ['home','game','love','music','photos'];
+      if (!valid.includes(page)) page = 'home';
+      pageSections.forEach(el => el.classList.toggle('page-active', el.dataset.page === page));
+      pageButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.pageTarget === page));
+      if (updateHash) history.replaceState(null, '', '#' + page);
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+    pageButtons.forEach(btn => btn.addEventListener('click', () => showPage(btn.dataset.pageTarget)));
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', event => {
+        const id = link.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if (target && target.classList.contains('page-section')) {
+          event.preventDefault();
+          showPage(pageAliases[id] || target.dataset.page || 'home');
+        }
+      });
+    });
+    const initialPage = location.hash.replace('#','');
+    showPage(['home','game','love','music','photos'].includes(initialPage) ? initialPage : (pageAliases[initialPage] || 'home'), false);
+
+    // Encrypted private-photo gate. The original image is not hosted in plaintext.
+    // Password-derived AES-GCM decryption happens only after the visitor enters the password.
+    const photoLock = document.getElementById("photoLock");
+    const photoGalleryContent = document.getElementById("photoGalleryContent");
+    const photoUnlockForm = document.getElementById("photoUnlockForm");
+    const photoPassword = document.getElementById("photoPassword");
+    const photoLockError = document.getElementById("photoLockError");
+    const photoUnlockButton = photoUnlockForm.querySelector('button[type="submit"]');
+    let privatePhotoObjectUrl = null;
+    const permanentPhotoObjectUrls = [];
+
+    async function decryptPermanentPhoto(password, fileName = "sonaaa-special.enc") {
+      const response = await fetch("./" + fileName, { cache: "no-store" });
+      if (!response.ok) throw new Error("Encrypted photo file could not be loaded.");
+      const packed = new Uint8Array(await response.arrayBuffer());
+      if (packed.length < 45) throw new Error("Encrypted photo file is incomplete.");
+      const salt = packed.slice(0, 16);
+      const iv = packed.slice(16, 28);
+      const ciphertext = packed.slice(28);
+      const material = await crypto.subtle.importKey(
+        "raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveKey"]
+      );
+      const key = await crypto.subtle.deriveKey(
+        { name: "PBKDF2", salt, iterations: 600000, hash: "SHA-256" },
+        material,
+        { name: "AES-GCM", length: 256 },
+        false,
+        ["decrypt"]
+      );
+      const plaintext = await crypto.subtle.decrypt(
+        { name: "AES-GCM", iv, additionalData: new TextEncoder().encode("Sonaaa private photo v1") },
+        key,
+        ciphertext
+      );
+      return new Blob([plaintext], { type: "image/webp" });
+    }
+
+    function setPhotoUnlocked(unlocked) {
+      photoLock.classList.toggle("hidden", unlocked);
+      photoGalleryContent.classList.toggle("hidden", !unlocked);
+      document.querySelectorAll('[data-private-gallery="true"]').forEach(section => {
+        section.classList.toggle("private-gallery-locked", !unlocked);
+      });
+    }
+
+    photoUnlockForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      photoUnlockErrorState(true);
+      photoUnlockButton.disabled = true;
+      photoUnlockButton.textContent = "Unlocking…";
+      try {
+        const enteredPassword = photoPassword.value;
+        const decryptedPhoto = await decryptPermanentPhoto(enteredPassword);
+        const photo = document.getElementById("galleryImg1");
+        if (privatePhotoObjectUrl) URL.revokeObjectURL(privatePhotoObjectUrl);
+        privatePhotoObjectUrl = URL.createObjectURL(decryptedPhoto);
+        photo.src = privatePhotoObjectUrl;
+        // The three newly supplied permanent photos are encrypted in the site bundle too.
+        const permanentPhotoFiles = ["sonaaa-photo2.enc", "sonaaa-photo3.enc", "sonaaa-photo4.enc", "sonaaa-photo5.enc", "sonaaa-photo6.enc", "sonaaa-photo7.enc", "sonaaa-photo8.enc", "sonaaa-photo9.enc", "sonaaa-photo10.enc"];
+        for (let i = 0; i < permanentPhotoFiles.length; i++) {
+          const blob = await decryptPermanentPhoto(enteredPassword, permanentPhotoFiles[i]);
+          const url = URL.createObjectURL(blob);
+          const target = document.getElementById("galleryImg" + (i + 6));
+          target.src = url;
+          permanentPhotoObjectUrls.push(url);
+        }
+        restoreSavedPhotosAfterUnlock();
+        photoLockError.classList.add("hidden");
+        setPhotoUnlocked(true);
+        photoPassword.value = "";
+      } catch (error) {
+        photoLockError.textContent = "Incorrect password or private photo could not be opened. Please try again.";
+        photoLockError.classList.remove("hidden");
+        photoPassword.select();
+      } finally {
+        photoUnlockButton.disabled = false;
+        photoUnlockButton.textContent = "Unlock Photos ❤️";
+      }
+    });
+
+    function photoUnlockErrorState(clear) {
+      if (clear) photoLockError.classList.add("hidden");
+    }
+
+
+    // 5C. TRUTH OR DARE, SPIN WHEEL, AND WHO KNOWS ME BETTER
+    (() => {
+      const truths = ["What is one little thing that always makes you smile?", "Which song matches your mood today?", "What is a memory you never want to forget?", "What is your funniest school moment?", "If you could visit anywhere, where would you go?", "What is one thing you are proud of?"];
+      const dares = ["Send someone a kind compliment.", "Speak in a funny accent for 20 seconds.", "Draw a flower in 30 seconds.", "Name five things that make you happy.", "Do your best dramatic movie dialogue.", "Make up a two-line silly poem."];
+      const prompt = document.getElementById('todPrompt');
+      function pick(arr) { prompt.textContent = arr[Math.floor(Math.random()*arr.length)]; }
+      document.getElementById('truthBtn')?.addEventListener('click', () => pick(truths));
+      document.getElementById('dareBtn')?.addEventListener('click', () => pick(dares));
+
+      const wheelItems = ["Send a sweet compliment 💌", "Take a happy photo 📸", "Choose your favourite song 🎶", "Tell a funny joke 😂", "Pick a flower 🌷", "Enjoy a 1-minute dance 💃", "Share a happy memory ✨", "You win a virtual hug 🤗"];
+      const spinBtn = document.getElementById('spinWheelBtn');
+      spinBtn?.addEventListener('click', () => {
+        const result = document.getElementById('wheelResult');
+        const text = document.getElementById('wheelText');
+        spinBtn.disabled = true; text.textContent = 'Spinning…';
+        result.style.transition = 'transform 1.2s cubic-bezier(.15,.7,.2,1)';
+        result.style.transform = `rotate(${1080 + Math.floor(Math.random()*720)}deg)`;
+        window.setTimeout(() => { text.textContent = wheelItems[Math.floor(Math.random()*wheelItems.length)]; spinBtn.disabled = false; }, 1250);
+      });
+
+      const questions = [
+        {q:"Which flower is often a lovely gift?", a:["Rose 🌹","Cactus 🌵","Mushroom 🍄"], c:0},
+        {q:"What makes a memory special?", a:["Kindness and laughter","The price of things","Being perfect"], c:0},
+        {q:"Which is a cheerful way to brighten a day?", a:["A kind message 💌","Ignoring everyone","A grumpy face"], c:0},
+        {q:"What should you do if a question feels too personal?", a:["Skip it","Feel pressured","Share it anyway"], c:0},
+        {q:"What is the best way to know someone better?", a:["Listen and ask kindly","Guess everything","Never talk"], c:0}
+      ];
+      let qi=0, score=0, chosen=false;
+      const qEl=document.getElementById('knowQuestion'), opts=document.getElementById('knowOptions'), feedback=document.getElementById('knowFeedback'), next=document.getElementById('knowNext');
+      function render(){
+        document.getElementById('knowProgress').textContent=`Question ${qi+1} of ${questions.length}`;
+        qEl.textContent=questions[qi].q; opts.innerHTML=''; feedback.textContent=''; chosen=false;
+        questions[qi].a.forEach((answer,i)=>{const b=document.createElement('button'); b.type='button'; b.textContent=answer; b.className='rounded-xl border border-rose-200 bg-white/80 p-3 text-left text-sm font-medium text-roseDeep hover:bg-rose-50'; b.addEventListener('click',()=>{if(chosen)return;chosen=true;if(i===questions[qi].c){score++;feedback.textContent='Correct! Nice one! 🌸';}else{feedback.textContent='Good try! The answer is: '+questions[qi].a[questions[qi].c];} [...opts.children].forEach(x=>x.disabled=true);});opts.appendChild(b);});
+        next.textContent=qi===questions.length-1?'See score 🏆':'Next question →'; document.getElementById('knowScore').textContent=`Score: ${score} / ${questions.length}`;
+      }
+      next?.addEventListener('click',()=>{if(!chosen){feedback.textContent='Choose an answer first!';return;}if(qi<questions.length-1){qi++;render();}else{qEl.textContent=`You scored ${score} out of ${questions.length}!`;opts.innerHTML='';feedback.textContent='Thanks for playing! Want another round?';next.textContent='Play again ↻';next.onclick=()=>{qi=0;score=0;next.onclick=null;render();};document.getElementById('knowProgress').textContent='Quiz complete';}});
+      render();
+    })();
+
+    // Initialize Quiz
+    loadQuestion();
+  
+    // TEMPLE-RUN STYLE 3D ENDLESS RUNNER (touch controlled, full screen)
+    (() => {
+      const full = document.getElementById("runFull"), cv = document.getElementById("runCanvas"); if (!cv) return;
+      const ctx = cv.getContext("2d"), ov = document.getElementById("runOverlay"), msg = document.getElementById("runMsg");
+      const elH = document.getElementById("runHearts"), elD = document.getElementById("runDist"), elB = document.getElementById("runBest");
+      let best = 0; try { best = +localStorage.getItem("sonaaa_run_best") || 0; } catch (e) {} elB.textContent = best;
+      let W, H, DPR, HOR, GY, LW;
+      function resize() { DPR = Math.min(2, window.devicePixelRatio || 1); W = full.clientWidth; H = full.clientHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); HOR = H * 0.30; GY = H * 0.84; LW = Math.min(W * 0.30, H * 0.22); }
+      let jbuf = 0, running = false, lane, laneX, jy, vy, slideT, speed, dist, hearts, items, deco, spawnT, decoT, raf, last, shake, tm, dead;
+      function reset() { lane = 0; laneX = 0; jy = 0; vy = 0; slideT = 0; speed = 14; dist = 0; hearts = 0; items = []; deco = []; spawnT = 0.5; decoT = 0; shake = 0; tm = 0; dead = false; jbuf = 0; }
+      const FAR = 70;
+      const sc = d => 1 / (1 + d / 7);
+      const P = (x, d) => { const s = sc(d); return { x: W / 2 + x * LW * s + (W / 2 - W / 2), y: HOR + (GY - HOR) * s, s }; };
+      function spawn() {
+        const l = Math.floor(Math.random() * 3) - 1, r = Math.random();
+        if (r < 0.4) { for (let i = 0; i < 5; i++) items.push({ t: "heart", l, d: FAR + i * 2.2 }); }
+        else if (r < 0.58) items.push({ t: "fire", l, d: FAR });
+        else if (r < 0.72) items.push({ t: "pit", l, d: FAR });
+        else if (r < 0.86) items.push({ t: "gate", l, d: FAR });
+        else { const free = Math.floor(Math.random() * 3) - 1; for (let ll = -1; ll <= 1; ll++) if (ll !== free) items.push({ t: "wall", l: ll, d: FAR }); items.push({ t: "heart", l: free, d: FAR }); }
+      }
+      const go = d => { if (running) lane = Math.max(-1, Math.min(1, lane + d)); };
+      const jump = () => { if (!running) return; if (jy === 0) { vy = 11; slideT = 0; } else jbuf = 0.18; };
+      const slide = () => { if (running) { if (jy > 0) vy = -22; slideT = 0.7; } };
+      function end() {
+        if (dead) return; dead = true; running = false; shake = 0.4; cancelAnimationFrame(raf); draw();
+        const m = Math.floor(dist); if (m > best) { best = m; try { localStorage.setItem("sonaaa_run_best", best); } catch (e) {} elB.textContent = best; }
+        msg.innerHTML = "Oops! 💔<br><span style='font:400 18px sans-serif'>" + m + " m • " + hearts + " hearts" + (m >= best && m > 0 ? " • New best! 🏆" : "") + "</span>";
+        document.getElementById("runStart").textContent = "↻ Run Again"; ov.style.display = "flex";
+      }
+      function update(dt) {
+        tm += dt; speed = Math.min(30, speed + 0.35 * dt); dist += speed * dt;
+        laneX += (lane - laneX) * Math.min(1, dt * 28);
+        if (jbuf > 0) { jbuf -= dt; if (jy === 0) { vy = 11; slideT = 0; jbuf = 0; } }
+        if (jy > 0 || vy > 0) { jy += vy * dt; vy -= 38 * dt; if (jy <= 0) { jy = 0; vy = 0; } }
+        if (slideT > 0) slideT -= dt;
+        spawnT -= dt; if (spawnT <= 0) { spawn(); spawnT = Math.max(0.5, 1.5 - speed / 30) + Math.random() * 0.4; }
+        decoT -= dt; if (decoT <= 0) { decoT = 0.35; deco.push({ s: -1, d: FAR }, { s: 1, d: FAR }); }
+        for (const o of items) o.d -= speed * dt; for (const o of deco) o.d -= speed * dt;
+        deco = deco.filter(o => o.d > -3);
+        items = items.filter(o => {
+          if (o.l === lane && o.d < 0.7 && o.d > -0.7) {
+            if (o.t === "heart") { hearts++; return false; }
+            if (o.t === "fire" && jy < 0.9) { end(); return true; }
+            if (o.t === "pit" && jy < 0.5) { end(); return true; }
+            if (o.t === "gate" && slideT <= 0) { end(); return true; }
+            if (o.t === "wall") { end(); return true; }
+          }
+          return o.d > -3;
+        });
+        elH.textContent = hearts; elD.textContent = Math.floor(dist);
+      }
+      function quad(a, b, c, d, col) { ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.lineTo(c.x, c.y); ctx.lineTo(d.x, d.y); ctx.closePath(); ctx.fill(); }
+      function draw() {
+        ctx.save(); if (shake > 0) { ctx.translate((Math.random() - .5) * 14, (Math.random() - .5) * 14); shake -= 0.016; }
+        const g = ctx.createLinearGradient(0, 0, 0, HOR); g.addColorStop(0, "#0a0206"); g.addColorStop(1, "#6a0f24"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, HOR + 2);
+        ctx.fillStyle = "#14070d"; ctx.fillRect(0, HOR, W, H - HOR);
+        const camX = -laneX * 0.35;
+        const PP = (x, d) => P(x + camX, d);
+        quad(PP(-1.6, 200), PP(1.6, 200), PP(1.6, -3), PP(-1.6, -3), "#2b0d16");
+        for (let i = 0; i < 40; i++) { const d = ((i * 2 - (dist % 2)) + 2) , a = PP(-1.6, d), b = PP(1.6, d), c = PP(1.6, d + 1), e = PP(-1.6, d + 1); if (i % 2 === 0) quad(a, b, c, e, "rgba(255,40,70,.07)"); }
+        ctx.strokeStyle = "rgba(255,70,95,.8)"; ctx.lineWidth = 3;
+        [-1.5, -0.5, 0.5, 1.5].forEach(x => { const a = PP(x, 200), b = PP(x, -3); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); });
+        for (const o of deco.slice().sort((a, b) => b.d - a.d)) { const p = PP(o.s * 2.1, o.d), s = p.s; const hh = LW * 2.2 * s, w = LW * 0.35 * s; ctx.fillStyle = "#3a0b18"; ctx.fillRect(p.x - w / 2, p.y - hh, w, hh); ctx.fillStyle = "#ff2b48"; ctx.fillRect(p.x - w / 2, p.y - hh, w, 4 * s + 1); }
+        const list = items.slice().sort((a, b) => b.d - a.d);
+        const drawPlayerAt = (d0) => list.filter(o => o.d > d0);
+        let drawnPlayer = false;
+        const player = () => {
+          const p = PP(laneX, 0), u = LW * 0.5, run = Math.sin(tm * 14 * (speed / 14 > 1.6 ? 1.6 : speed / 14));
+          const sl = slideT > 0, bob = jy > 0 || sl ? 0 : Math.abs(run) * u * 0.06, y0 = p.y - jy * LW * 0.55 - bob;
+          ctx.fillStyle = "rgba(0,0,0,.5)"; ctx.beginPath(); ctx.ellipse(p.x, p.y + 3, u * 0.55 * (1 - jy * 0.2), u * 0.14, 0, 0, 7); ctx.fill();
+          const bodyH = sl ? u * 0.7 : u * 1.5;
+          const legs = (jy > 0 || sl) ? 0 : run * u * 0.35;
+          ctx.fillStyle = "#26124f"; ctx.fillRect(p.x - u * 0.28, y0 - u * 0.6 + (sl ? u * 0.2 : 0), u * 0.24, u * 0.6 - legs * 0.4); ctx.fillRect(p.x + u * 0.04, y0 - u * 0.6 + (sl ? u * 0.2 : 0), u * 0.24, u * 0.6 + legs * 0.4);
+          ctx.fillStyle = "#ff3b57"; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(p.x - u * 0.36, y0 - bodyH, u * 0.72, bodyH - u * 0.5 + (sl ? u * 0.2 : 0), u * 0.12) : ctx.rect(p.x - u * 0.36, y0 - bodyH, u * 0.72, bodyH - u * 0.5); ctx.fill();
+          ctx.fillStyle = "#ffcfb8"; ctx.fillRect(p.x - u * 0.5, y0 - bodyH + u * 0.1 - (jy > 0 ? u * 0.2 : legs * 0.5), u * 0.14, u * 0.5); ctx.fillRect(p.x + u * 0.36, y0 - bodyH + u * 0.1 - (jy > 0 ? u * 0.2 : -legs * 0.5), u * 0.14, u * 0.5);
+          ctx.fillStyle = "#ffd7c2"; ctx.beginPath(); ctx.arc(p.x, y0 - bodyH - u * 0.22, u * 0.27, 0, 7); ctx.fill();
+          ctx.fillStyle = "#1a0a10"; ctx.beginPath(); ctx.arc(p.x, y0 - bodyH - u * 0.26, u * 0.29, Math.PI, 0); ctx.fill();
+          ctx.fillRect(p.x - u * 0.29, y0 - bodyH - u * 0.26, u * 0.12, u * 0.9 + Math.sin(tm * 10) * u * 0.05); ctx.fillRect(p.x + u * 0.17, y0 - bodyH - u * 0.26, u * 0.12, u * 0.9 - Math.sin(tm * 10) * u * 0.05);
+        };
+        for (const o of list) {
+          if (!drawnPlayer && o.d <= 0) { player(); drawnPlayer = true; }
+          if (o.d > FAR + 12) continue;
+          const p = PP(o.l, o.d), s = p.s, u = LW * s, fog = Math.min(1, Math.max(0.25, 1.2 - o.d / 80)); ctx.globalAlpha = fog;
+          if (o.t === "heart") { ctx.font = (u * 0.5) + "px serif"; ctx.textAlign = "center"; ctx.fillText("❤️", p.x, p.y - u * (0.35 + 0.1 * Math.sin(tm * 6 + o.d))); }
+          else if (o.t === "fire") { const fh = u * 0.8; const gr = ctx.createLinearGradient(0, p.y - fh, 0, p.y); gr.addColorStop(0, "#ffd54a"); gr.addColorStop(0.5, "#ff6a1a"); gr.addColorStop(1, "#c1121f"); ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(p.x - u * 0.4, p.y); ctx.lineTo(p.x - u * 0.25, p.y - fh * (0.7 + 0.2 * Math.sin(tm * 20))); ctx.lineTo(p.x, p.y - fh); ctx.lineTo(p.x + u * 0.25, p.y - fh * (0.7 + 0.2 * Math.cos(tm * 18))); ctx.lineTo(p.x + u * 0.4, p.y); ctx.fill(); }
+          else if (o.t === "pit") { const a = PP(o.l - 0.5, o.d + 1.2), b = PP(o.l + 0.5, o.d + 1.2), c = PP(o.l + 0.5, o.d - 1.2), e = PP(o.l - 0.5, o.d - 1.2); quad(a, b, c, e, "#000"); ctx.strokeStyle = "#ff2b48"; ctx.lineWidth = 2; ctx.stroke(); }
+          else if (o.t === "gate") { ctx.fillStyle = "#b3122c"; ctx.fillRect(p.x - u * 0.5, p.y - u * 1.25, u, u * 0.5); ctx.fillStyle = "#fff"; ctx.fillRect(p.x - u * 0.5, p.y - u * 1.25, u * 0.08, u * 1.25); ctx.fillRect(p.x + u * 0.42, p.y - u * 1.25, u * 0.08, u * 1.25); ctx.fillStyle = "#fff"; ctx.font = (u * 0.28) + "px sans-serif"; ctx.textAlign = "center"; ctx.fillText("SLIDE", p.x, p.y - u * 0.92); }
+          else if (o.t === "wall") { ctx.fillStyle = "#6b0f20"; ctx.fillRect(p.x - u * 0.48, p.y - u * 1.3, u * 0.96, u * 1.3); ctx.strokeStyle = "#ff4b5f"; ctx.lineWidth = 2; ctx.strokeRect(p.x - u * 0.48, p.y - u * 1.3, u * 0.96, u * 1.3); }
+          ctx.globalAlpha = 1;
+        }
+        if (!drawnPlayer) player();
+        if (speed > 20) { ctx.strokeStyle = "rgba(255,255,255,.15)"; ctx.lineWidth = 2; for (let i = 0; i < 10; i++) { const x = Math.random() * W, y = Math.random() * H * 0.7 + HOR; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + (x - W / 2) * 0.1, y + 30); ctx.stroke(); } }
+        ctx.restore();
+      }
+      function loop(t) { if (!running) return; const dt = Math.min(0.04, (t - last) / 1000); last = t; update(dt); if (running) { draw(); raf = requestAnimationFrame(loop); } }
+      function start() { reset(); ov.style.display = "none"; running = true; last = performance.now(); raf = requestAnimationFrame(loop); }
+      function openGame() { full.style.display = "block"; resize(); reset(); msg.textContent = "Ready to run, Sonaaa?"; document.getElementById("runStart").textContent = "▶ Start Running"; ov.style.display = "flex"; draw(); try { full.requestFullscreen && full.requestFullscreen(); } catch (e) {} }
+      function closeGame() { running = false; cancelAnimationFrame(raf); full.style.display = "none"; try { document.fullscreenElement && document.exitFullscreen(); } catch (e) {} }
+      document.getElementById("runOpen").addEventListener("click", openGame);
+      document.getElementById("runClose").addEventListener("click", closeGame);
+      document.getElementById("runStart").addEventListener("click", start);
+      window.addEventListener("resize", () => { if (full.style.display !== "none") { resize(); draw(); } });
+      window.addEventListener("keydown", e => { if (!running) return; const k = e.key; if (k === "ArrowLeft" || k === "a") go(-1); else if (k === "ArrowRight" || k === "d") go(1); else if (k === "ArrowUp" || k === "w" || k === " ") jump(); else if (k === "ArrowDown" || k === "s") slide(); else return; e.preventDefault(); });
+      let sx = 0, sy = 0, done = false;
+      cv.addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; done = false; e.preventDefault(); }, { passive: false });
+      cv.addEventListener("touchmove", e => { if (done) return; const t = e.touches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < 9) return; done = true;
+        if (Math.abs(dx) > Math.abs(dy)) go(dx > 0 ? 1 : -1); else if (dy < 0) jump(); else slide(); e.preventDefault(); }, { passive: false });
+      cv.addEventListener("touchend", e => { if (!done) jump(); e.preventDefault(); }, { passive: false });
+      cv.addEventListener("mousedown", e => { if (running) jump(); });
+      document.addEventListener("visibilitychange", () => { if (document.hidden && running) end(); });
+    })();
+</script>
+</body>
+</html>
